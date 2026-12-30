@@ -49,6 +49,7 @@ class Cargo:
         self.route = ()
         self.yaw = 0.0
         self.sent_at = 0.0
+        self.asked = 0
         self.last = time.monotonic()
 
     @property
@@ -59,8 +60,18 @@ class Cargo:
         return self.attached is False
 
     def _ask(self, publisher, now):
-        if now - self.sent_at > 0.3:        # gửi lặp tới khi Gazebo xác nhận
+        """Gửi lặp tới khi Gazebo xác nhận.
+
+        Gazebo chỉ báo khi trạng thái THAY ĐỔI, và tin đó có thể mất nếu cầu nối chưa kịp kết nối
+        lúc khởi động. Hỏi mãi không thấy trả lời thì gửi lệnh ngược lại một lần để nó báo lại.
+        """
+        if self.sent_at == 0.0:
+            self.asked = 0
+        if now - self.sent_at > 0.3:
             self.sent_at = now
+            self.asked += 1
+            if self.asked % 5 == 0:
+                publisher = self.pub_attach if publisher is self.pub_detach else self.pub_detach
             publisher.publish(Empty())
 
     def _hide(self):
