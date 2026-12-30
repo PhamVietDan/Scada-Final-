@@ -1,0 +1,237 @@
+[      9.90s] >>> PHANH ESP6 (!B) [cross] — d=23.3cm, nhường ESP8: cách điểm xung đột 17.8cm > 15.0cm
+[     12.60s] >>> CHO ESP6 ĐI TIẾP (!K) — vuông góc: đã cách 40.0cm >= 40.0cm
+[     13.10s] >>> PHANH ESP8 (!B) [cross] — d=29.4cm, nhường ESP4: cách điểm xung đột 25.3cm > 15.0cm
+[     14.90s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP4: ESP4 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[     17.90s] >>> CHO ESP2 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     18.35s] >>> PHANH ESP7 (!B) [follow] — d=27.8cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     18.60s] >>> CHO ESP8 ĐI TIẾP (!K) — vuông góc: đã cách 40.3cm >= 40.0cm
+[     21.45s] >>> CHO ESP7 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     22.60s] >>> PHANH ESP8 (!B) [follow] — d=29.8cm, nhường ESP4: ESP4 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     23.10s] >>> PHANH ESP3 (!B) [cross] — d=15.0cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[     24.20s] >>> CHO ESP3 ĐI TIẾP (!K) — vuông góc: đã cách 40.9cm >= 40.0cm
+[     24.75s] >>> CHO ESP8 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     26.50s] >>> PHANH ESP4 (!B) [cross] — d=15.0cm, nhường ESP8: ESP8 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     26.65s] >>> PHANH ESP5 (!B) [cross] — d=29.7cm, nhường ESP2: cách điểm xung đột 25.3cm > 15.6cm
+[     26.80s] >>> PHANH ESP3 (!B) [cross] — d=29.4cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[     27.50s] >>> PHANH ESP6 (!B) [cross] — d=28.7cm, nhường ESP1: cách điểm xung đột 24.1cm > 15.6cm
+[     27.75s] >>> CHO ESP5 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     29.15s] >>> CHO ESP4 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     29.95s] >>> CHO ESP3 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     30.55s] >>> PHANH ESP5 (!B) [follow] — d=29.8cm, nhường ESP1: ESP1 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     31.10s] >>> CHO ESP5 ĐI TIẾP (!K) — nối đuôi: đã cách 40.7cm >= 40.0cm
+[     31.70s] >>> PHANH ESP4 (!B) [cross] — d=28.0cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (-3.4cm) -> ưu tiên cho nó thoát
+[     32.75s] >>> CHO ESP4 ĐI TIẾP (!K) — vuông góc: đã cách 40.5cm >= 40.0cm
+[     32.95s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     34.75s] >>> PHANH ESP3 (!B) [cross] — d=28.7cm, nhường ESP7: cách điểm xung đột 24.1cm > 15.6cm
+[     35.45s] >>> PHANH ESP4 (!B) [cross] — d=29.2cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (-20.9cm) -> ưu tiên cho nó thoát
+[     35.55s] >>> PHANH ESP1 (!B) [cross] — d=29.4cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[     37.00s] >>> PHANH ESP6 (!B) [cross] — d=29.3cm, nhường ESP3: cách điểm xung đột 27.8cm > 9.1cm
+[     37.15s] >>> CHO ESP1 ĐI TIẾP (!K) — vuông góc: đã cách 40.9cm >= 40.0cm
+[     41.90s] >>> CHO ESP3 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     41.90s] >>> PHANH ESP7 (!B) [cross] — d=19.7cm, nhường ESP6: cách điểm xung đột 15.0cm > 12.8cm
+[     42.55s] >>> CHO ESP4 ĐI TIẾP (!K) — vuông góc: đã cách 41.0cm >= 40.0cm
+[     44.00s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     44.00s] >>> PHANH ESP3 (!B) [cross] — d=15.0cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     45.45s] >>> PHANH ESP5 (!B) [cross] — d=29.4cm, nhường ESP2: cách điểm xung đột 25.3cm > 15.0cm
+[     45.80s] >>> CHO ESP5 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     45.85s] >>> PHANH ESP6 (!B) [cross] — d=29.5cm, nhường ESP4: cách điểm xung đột 26.6cm > 12.8cm
+[     48.05s] >>> CHO ESP6 ĐI TIẾP (!K) — vuông góc: đã cách 40.0cm >= 40.0cm
+[     48.65s] >>> PHANH ESP6 (!B) [follow] — d=28.1cm, nhường ESP4: ESP4 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     49.55s] >>> PHANH ESP5 (!B) [cross] — d=29.6cm, nhường ESP8: cách điểm xung đột 21.6cm > 20.3cm
+[     50.85s] >>> CHO ESP5 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     50.95s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     51.35s] >>> CHO ESP7 ĐI TIẾP (!K) — vuông góc: đã cách 40.3cm >= 40.0cm
+[     52.10s] >>> PHANH ESP7 (!B) [follow] — d=27.8cm, nhường ESP6: ESP6 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     52.30s] >>> PHANH ESP4 (!B) [cross] — d=27.8cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     52.65s] >>> PHANH ESP6 (!B) [cross] — d=29.8cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     53.95s] >>> CHO ESP6 ĐI TIẾP (!K) — vuông góc: đã cách 40.7cm >= 40.0cm
+[     54.70s] >>> PHANH ESP6 (!B) [follow] — d=27.6cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     55.30s] >>> PHANH ESP1 (!B) [follow] — d=28.8cm, nhường ESP4: ESP4 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     56.45s] >>> CHO ESP6 ĐI TIẾP (!K) — nối đuôi: đã cách 40.3cm >= 40.0cm
+[     56.90s] >>> PHANH ESP8 (!B) [cross] — d=28.0cm, nhường ESP6: cách điểm xung đột 27.8cm > 2.9cm
+[     57.00s] >>> CHO ESP7 ĐI TIẾP (!K) — nối đuôi: đã cách 40.6cm >= 40.0cm
+[     57.70s] >>> PHANH ESP6 (!B) [cross] — d=27.9cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     57.90s] >>> CHO ESP3 ĐI TIẾP (!K) — vuông góc: đã cách 41.0cm >= 40.0cm
+[     58.70s] >>> CHO ESP6 ĐI TIẾP (!K) — vuông góc: đã cách 40.1cm >= 40.0cm
+[     59.15s] >>> CHO ESP4 ĐI TIẾP (!K) — vuông góc: đã cách 40.5cm >= 40.0cm
+[     59.25s] >>> CHO ESP8 ĐI TIẾP (!K) — vuông góc: đã cách 40.4cm >= 40.0cm
+[     59.35s] >>> PHANH ESP6 (!B) [follow] — d=28.2cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     59.70s] >>> CHO ESP1 ĐI TIẾP (!K) — nối đuôi: đã cách 40.9cm >= 40.0cm
+[     59.85s] >>> PHANH ESP7 (!B) [cross] — d=16.0cm, nhường ESP1: ESP1 ĐÃ QUA điểm xung đột (-5.6cm) -> ưu tiên cho nó thoát
+[     61.20s] >>> PHANH ESP8 (!B) [cross] — d=29.7cm, nhường ESP3: cách điểm xung đột 25.6cm > 15.0cm
+[     63.45s] >>> CHO ESP7 ĐI TIẾP (!K) — vuông góc: đã cách 40.1cm >= 40.0cm
+[     63.80s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     66.30s] >>> CHO ESP8 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     68.05s] >>> PHANH ESP1 (!B) [cross] — d=29.4cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[     69.15s] >>> CHO ESP1 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     74.10s] >>> PHANH ESP6 (!B) [cross] — d=21.2cm, nhường ESP5: hoà -> ESP6 VỪA QUAY XONG, nhường xe đang chạy thẳng
+[     75.15s] >>> PHANH ESP2 (!B) [follow] — d=27.8cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     77.30s] >>> PHANH ESP8 (!B) [cross] — d=27.8cm, nhường ESP6: ESP6 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     78.30s] >>> CHO ESP2 ĐI TIẾP (!K) — nối đuôi: đã cách 40.0cm >= 40.0cm
+[     80.60s] >>> CHO ESP6 ĐI TIẾP (!K) — vuông góc: đã cách 40.9cm >= 40.0cm
+[     82.35s] >>> CHO ESP8 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     83.65s] >>> PHANH ESP1 (!B) [cross] — d=29.5cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (-9.7cm) -> ưu tiên cho nó thoát
+[     86.80s] >>> CHO ESP1 ĐI TIẾP (!K) — vuông góc: đã cách 40.7cm >= 40.0cm
+[     92.25s] >>> PHANH ESP1 (!B) [cross] — d=29.4cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[     92.40s] >>> CHO ESP1 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[     94.75s] >>> PHANH ESP3 (!B) [cross] — d=15.3cm, nhường ESP8: ESP8 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[     95.00s] >>> PHANH ESP6 (!B) [cross] — d=29.9cm, nhường ESP2: cách điểm xung đột 24.1cm > 17.8cm
+[     95.85s] >>> CHO ESP3 ĐI TIẾP (!K) — vuông góc: đã cách 41.0cm >= 40.0cm
+[     97.10s] >>> PHANH ESP4 (!B) [cross] — d=27.8cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[     98.35s] >>> CHO ESP4 ĐI TIẾP (!K) — vuông góc: đã cách 40.5cm >= 40.0cm
+[    100.30s] >>> PHANH ESP4 (!B) [cross] — d=29.9cm, nhường ESP7: cách điểm xung đột 24.1cm > 17.8cm
+[    103.30s] >>> CHO ESP4 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    104.30s] >>> CHO ESP6 ĐI TIẾP (!K) — vuông góc: đã cách 40.2cm >= 40.0cm
+[    104.90s] >>> PHANH ESP6 (!B) [cross] — d=29.7cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    105.60s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    111.75s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP6: cách điểm xung đột 25.3cm > 15.0cm
+[    113.25s] >>> PHANH ESP3 (!B) [cross] — d=29.4cm, nhường ESP1: cách điểm xung đột 25.3cm > 15.0cm
+[    113.80s] >>> CHO ESP3 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    115.15s] >>> PHANH ESP7 (!B) [cross] — d=29.4cm, nhường ESP1: cách điểm xung đột 25.3cm > 15.0cm
+[    116.15s] >>> CHO ESP7 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    116.20s] >>> PHANH ESP3 (!B) [cross] — d=29.4cm, nhường ESP8: cách điểm xung đột 25.3cm > 15.0cm
+[    116.40s] >>> CHO ESP3 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    116.95s] >>> CHO ESP2 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    118.85s] >>> PHANH ESP5 (!B) [cross] — d=29.4cm, nhường ESP2: cách điểm xung đột 25.3cm > 15.0cm
+[    118.90s] >>> PHANH ESP7 (!B) [cross] — d=21.2cm, nhường ESP4: hoà -> ESP7 VỪA QUAY XONG, nhường xe đang chạy thẳng
+[    118.95s] >>> PHANH ESP8 (!B) [cross] — d=29.0cm, nhường ESP6: cách điểm xung đột 26.6cm > 11.6cm
+[    121.10s] >>> CHO ESP8 ĐI TIẾP (!K) — vuông góc: đã cách 40.0cm >= 40.0cm
+[    124.30s] >>> CHO ESP5 ĐI TIẾP (!K) — vuông góc: đã cách 40.0cm >= 40.0cm
+[    125.25s] >>> CHO ESP7 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    125.45s] >>> PHANH ESP5 (!B) [follow] — d=28.1cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    125.85s] >>> PHANH ESP8 (!B) [follow] — d=27.8cm, nhường ESP6: ESP6 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    127.25s] >>> CHO ESP5 ĐI TIẾP (!K) — nối đuôi: đã cách 40.9cm >= 40.0cm
+[    127.55s] >>> PHANH ESP3 (!B) [cross] — d=28.0cm, nhường ESP7: cách điểm xung đột 27.8cm > 2.8cm
+[    127.95s] >>> CHO ESP8 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    128.35s] >>> PHANH ESP1 (!B) [cross] — d=19.7cm, nhường ESP7: cách điểm xung đột 15.0cm > 12.8cm
+[    128.85s] >>> CHO ESP3 ĐI TIẾP (!K) — vuông góc: đã cách 40.5cm >= 40.0cm
+[    129.70s] >>> PHANH ESP6 (!B) [follow] — d=16.0cm, nhường ESP8: ESP8 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    130.70s] >>> CHO ESP6 ĐI TIẾP (!K) — nối đuôi: đã cách 40.9cm >= 40.0cm
+[    131.05s] >>> CHO ESP1 ĐI TIẾP (!K) — vuông góc: đã cách 40.9cm >= 40.0cm
+[    134.50s] >>> PHANH ESP6 (!B) [cross] — d=29.4cm, nhường ESP8: ESP8 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    135.60s] >>> PHANH ESP4 (!B) [cross] — d=26.3cm, nhường ESP3: cách điểm xung đột 21.6cm > 15.0cm
+[    136.45s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    137.05s] >>> PHANH ESP7 (!B) [cross] — d=21.0cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (-14.7cm) -> ưu tiên cho nó thoát
+[    138.20s] >>> PHANH ESP8 (!B) [follow] — d=18.4cm, nhường ESP6: ESP6 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    139.10s] >>> CHO ESP8 ĐI TIẾP (!K) — nối đuôi: đã cách 40.9cm >= 40.0cm
+[    139.85s] >>> PHANH ESP8 (!B) [follow] — d=27.8cm, nhường ESP6: ESP6 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    140.65s] >>> CHO ESP4 ĐI TIẾP (!K) — vuông góc: đã cách 40.8cm >= 40.0cm
+[    141.60s] >>> CHO ESP8 ĐI TIẾP (!K) — nối đuôi: đã cách 40.5cm >= 40.0cm
+[    142.95s] >>> PHANH ESP7 (!B) [cross] — d=29.7cm, nhường ESP2: cách điểm xung đột 25.3cm > 15.6cm
+[    144.05s] >>> CHO ESP7 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    146.00s] >>> PHANH ESP1 (!B) [cross] — d=28.4cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (-5.9cm) -> ưu tiên cho nó thoát
+[    146.55s] >>> PHANH ESP3 (!B) [cross] — d=29.4cm, nhường ESP4: cách điểm xung đột 25.3cm > 15.0cm
+[    146.80s] >>> CHO ESP3 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    147.25s] >>> CHO ESP1 ĐI TIẾP (!K) — vuông góc: đã cách 40.5cm >= 40.0cm
+[    147.55s] >>> PHANH ESP4 (!B) [cross] — d=28.6cm, nhường ESP1: cách điểm xung đột 27.8cm > 6.9cm
+[    150.05s] >>> CHO ESP4 ĐI TIẾP (!K) — vuông góc: đã cách 40.7cm >= 40.0cm
+[    156.75s] >>> PHANH ESP3 (!B) [cross] — d=29.9cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (-10.9cm) -> ưu tiên cho nó thoát
+[    158.00s] >>> CHO ESP3 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    159.65s] >>> PHANH ESP5 (!B) [cross] — d=29.6cm, nhường ESP7: cách điểm xung đột 21.6cm > 20.3cm
+[    160.90s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-23.4cm) -> ưu tiên cho nó thoát
+[    160.95s] >>> CHO ESP5 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    161.55s] >>> CHO ESP2 ĐI TIẾP (!K) — vuông góc: đã cách 41.0cm >= 40.0cm
+[    163.15s] >>> PHANH ESP8 (!B) [cross] — d=29.4cm, nhường ESP6: cách điểm xung đột 25.3cm > 15.0cm
+[    163.70s] >>> CHO ESP8 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    167.40s] >>> PHANH ESP3 (!B) [cross] — d=15.0cm, nhường ESP4: ESP4 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    169.15s] >>> PHANH ESP5 (!B) [cross] — d=29.4cm, nhường ESP4: cách điểm xung đột 25.3cm > 15.0cm
+[    169.60s] >>> PHANH ESP1 (!B) [cross] — d=29.2cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-19.7cm) -> ưu tiên cho nó thoát
+[    173.70s] >>> PHANH ESP6 (!B) [cross] — d=29.5cm, nhường ESP8: cách điểm xung đột 26.6cm > 12.8cm
+[    173.85s] >>> CHO ESP3 ĐI TIẾP (!K) — vuông góc: đã cách 40.9cm >= 40.0cm
+[    174.90s] >>> PHANH ESP7 (!B) [cross] — d=27.8cm, nhường ESP1: ESP1 ĐÃ QUA điểm xung đột (-23.4cm) -> ưu tiên cho nó thoát
+[    175.80s] >>> CHO ESP5 ĐI TIẾP (!K) — vuông góc: đã cách 40.3cm >= 40.0cm
+[    176.45s] >>> CHO ESP1 ĐI TIẾP (!K) — vuông góc: đã cách 40.6cm >= 40.0cm
+[    177.10s] >>> CHO ESP7 ĐI TIẾP (!K) — vuông góc: đã cách 41.0cm >= 40.0cm
+[    178.05s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    182.35s] >>> PHANH ESP8 (!B) [cross] — d=28.2cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-4.7cm) -> ưu tiên cho nó thoát
+[    183.35s] >>> CHO ESP8 ĐI TIẾP (!K) — vuông góc: đã cách 40.7cm >= 40.0cm
+[    183.55s] >>> PHANH ESP2 (!B) [cross] — d=15.7cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-4.7cm) -> ưu tiên cho nó thoát
+[    184.85s] >>> CHO ESP2 ĐI TIẾP (!K) — vuông góc: đã cách 40.1cm >= 40.0cm
+[    188.20s] >>> PHANH ESP8 (!B) [cross] — d=29.4cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    189.15s] >>> CHO ESP8 ĐI TIẾP (!K) — vuông góc: đã cách 40.9cm >= 40.0cm
+[    195.60s] >>> PHANH ESP5 (!B) [cross] — d=28.7cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (-7.2cm) -> ưu tiên cho nó thoát
+[    196.50s] >>> CHO ESP5 ĐI TIẾP (!K) — vuông góc: đã cách 40.7cm >= 40.0cm
+[    198.45s] >>> PHANH ESP5 (!B) [cross] — d=29.7cm, nhường ESP6: ESP6 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    199.05s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP6: cách điểm xung đột 25.3cm > 15.0cm
+[    199.10s] >>> CHO ESP5 ĐI TIẾP (!K) — vuông góc: đã cách 41.1cm >= 40.0cm
+[    201.35s] >>> PHANH ESP1 (!B) [cross] — d=28.2cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (-4.7cm) -> ưu tiên cho nó thoát
+[    201.40s] >>> CHO ESP2 ĐI TIẾP (!K) — vuông góc: đã cách 40.2cm >= 40.0cm
+[    203.20s] >>> PHANH ESP6 (!B) [cross] — d=27.8cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    204.45s] >>> PHANH ESP2 (!B) [cross] — d=29.6cm, nhường ESP6: ESP6 ĐÃ QUA điểm xung đột (-17.2cm) -> ưu tiên cho nó thoát
+[    204.75s] >>> CHO ESP6 ĐI TIẾP (!K) — vuông góc: đã cách 40.0cm >= 40.0cm
+[    205.70s] >>> PHANH ESP7 (!B) [cross] — d=29.6cm, nhường ESP1: ESP1 ĐÃ QUA điểm xung đột (-17.2cm) -> ưu tiên cho nó thoát
+[    207.75s] >>> CHO ESP2 ĐI TIẾP (!K) — vuông góc: đã cách 40.2cm >= 40.0cm
+[    208.15s] >>> CHO ESP1 ĐI TIẾP (!K) — vuông góc: đã cách 40.5cm >= 40.0cm
+[    208.25s] >>> PHANH ESP4 (!B) [cross] — d=21.2cm, nhường ESP8: hoà -> ESP4 VỪA QUAY XONG, nhường xe đang chạy thẳng
+[    211.15s] >>> CHO ESP7 ĐI TIẾP (!K) — vuông góc: đã cách 40.2cm >= 40.0cm
+[    212.45s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP1: cách điểm xung đột 25.3cm > 15.0cm
+[    212.75s] >>> CHO ESP2 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    214.35s] >>> CHO ESP4 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    215.20s] >>> PHANH ESP6 (!B) [follow] — d=28.8cm, nhường ESP1: ESP1 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    215.65s] >>> CHO ESP6 ĐI TIẾP (!K) — nối đuôi: đã cách 40.0cm >= 40.0cm
+[    216.80s] >>> PHANH ESP5 (!B) [cross] — d=29.4cm, nhường ESP2: ESP2 ĐÃ QUA điểm xung đột (-14.9cm) -> ưu tiên cho nó thoát
+[    218.60s] >>> PHANH ESP7 (!B) [cross] — d=29.4cm, nhường ESP1: cách điểm xung đột 25.3cm > 15.0cm
+[    219.25s] >>> CHO ESP7 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    220.00s] >>> CHO ESP5 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    221.75s] >>> PHANH ESP2 (!B) [cross] — d=23.8cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-18.4cm) -> ưu tiên cho nó thoát
+[    222.50s] >>> CHO ESP2 ĐI TIẾP (!K) — vuông góc: đã cách 40.1cm >= 40.0cm
+[    228.55s] >>> PHANH ESP4 (!B) [cross] — d=29.7cm, nhường ESP7: cách điểm xung đột 25.3cm > 15.6cm
+[    229.65s] >>> CHO ESP4 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    230.90s] >>> PHANH ESP3 (!B) [cross] — d=28.7cm, nhường ESP7: cách điểm xung đột 24.1cm > 15.6cm
+[    232.00s] >>> CHO ESP3 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    233.00s] >>> PHANH ESP8 (!B) [follow] — d=29.7cm, nhường ESP6: ESP6 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    236.55s] >>> CHO ESP8 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    238.30s] >>> PHANH ESP6 (!B) [follow] — d=15.0cm, nhường ESP8: ESP8 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    239.40s] >>> CHO ESP6 ĐI TIẾP (!K) — nối đuôi: đã cách 40.9cm >= 40.0cm
+[    240.90s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    241.35s] >>> CHO ESP2 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    243.20s] >>> PHANH ESP6 (!B) [cross] — d=29.4cm, nhường ESP8: ESP8 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    245.15s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    246.65s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    249.00s] >>> CHO ESP2 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    249.95s] >>> PHANH ESP6 (!B) [cross] — d=28.5cm, nhường ESP8: cách điểm xung đột 24.1cm > 15.3cm
+[    250.90s] >>> PHANH ESP7 (!B) [cross] — d=29.4cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    251.60s] >>> CHO ESP7 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    252.25s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    253.20s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP6: cách điểm xung đột 25.3cm > 15.0cm
+[    253.35s] >>> PHANH ESP3 (!B) [follow] — d=18.4cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    253.55s] >>> PHANH ESP4 (!B) [follow] — d=27.8cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    253.75s] >>> CHO ESP2 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    254.15s] >>> PHANH ESP7 (!B) [cross] — d=28.8cm, nhường ESP1: cách điểm xung đột 21.6cm > 19.1cm
+[    254.80s] >>> PHANH ESP3 (!B) [follow] — d=28.8cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    261.35s] >>> PHANH ESP5 (!B) [cross] — d=29.5cm, nhường ESP2: cách điểm xung đột 26.6cm > 12.8cm
+[    262.35s] >>> CHO ESP7 ĐI TIẾP (!K) — vuông góc: đã cách 40.0cm >= 40.0cm
+[    262.90s] >>> CHO ESP3 ĐI TIẾP (!K) — nối đuôi: đã cách 40.9cm >= 40.0cm
+[    263.10s] >>> CHO ESP4 ĐI TIẾP (!K) — nối đuôi: đã cách 40.9cm >= 40.0cm
+[    263.85s] >>> PHANH ESP3 (!B) [follow] — d=28.1cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    265.70s] >>> CHO ESP5 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    266.70s] >>> PHANH ESP4 (!B) [follow] — d=29.7cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    267.45s] >>> PHANH ESP2 (!B) [follow] — d=17.2cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    268.25s] >>> CHO ESP3 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    268.40s] >>> CHO ESP2 ĐI TIẾP (!K) — nối đuôi: đã cách 40.9cm >= 40.0cm
+[    268.75s] >>> CHO ESP4 ĐI TIẾP (!K) — nối đuôi: đã cách 40.6cm >= 40.0cm
+[    269.15s] >>> PHANH ESP2 (!B) [follow] — d=27.8cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    270.00s] >>> PHANH ESP7 (!B) [cross] — d=16.1cm, nhường ESP3: ESP3 ĐÃ QUA điểm xung đột (-5.9cm) -> ưu tiên cho nó thoát
+[    270.30s] >>> PHANH ESP1 (!B) [cross] — d=29.8cm, nhường ESP7: ESP7 ĐÃ QUA điểm xung đột (+0.0cm) -> ưu tiên cho nó thoát
+[    271.25s] >>> CHO ESP7 ĐI TIẾP (!K) — vuông góc: đã cách 40.1cm >= 40.0cm
+[    272.40s] >>> CHO ESP1 ĐI TIẾP (!K) — vuông góc: đã cách 40.3cm >= 40.0cm
+[    273.25s] >>> CHO ESP2 ĐI TIẾP (!K) — nối đuôi: đã cách 40.5cm >= 40.0cm
+[    274.80s] >>> PHANH ESP6 (!B) [cross] — d=29.4cm, nhường ESP8: cách điểm xung đột 25.3cm > 15.0cm
+[    275.05s] >>> CHO ESP6 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    275.10s] >>> PHANH ESP2 (!B) [cross] — d=29.5cm, nhường ESP7: cách điểm xung đột 28.1cm > 9.1cm
+[    275.95s] >>> PHANH ESP3 (!B) [cross] — d=28.9cm, nhường ESP7: cách điểm xung đột 22.8cm > 17.8cm
+[    276.65s] >>> CHO ESP2 ĐI TIẾP (!K) — vuông góc: đã cách 40.7cm >= 40.0cm
+[    280.90s] >>> CHO ESP3 ĐI TIẾP (!K) — vuông góc: đã cách 41.2cm >= 40.0cm
+[    283.05s] >>> PHANH ESP7 (!B) [cross] — d=15.0cm, nhường ESP5: cách điểm xung đột 15.0cm > 0.3cm
+[    284.75s] >>> CHO ESP7 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    288.65s] >>> PHANH ESP8 (!B) [cross] — d=29.4cm, nhường ESP4: cách điểm xung đột 25.3cm > 15.0cm
+[    289.00s] >>> PHANH ESP1 (!B) [cross] — d=28.4cm, nhường ESP3: cách điểm xung đột 25.3cm > 12.8cm
+[    289.15s] >>> CHO ESP8 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    289.15s] >>> PHANH ESP5 (!B) [cross] — d=21.2cm, nhường ESP4: ESP4 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    290.10s] >>> CHO ESP5 ĐI TIẾP (!K) — vuông góc: đã cách 40.1cm >= 40.0cm
+[    293.15s] >>> PHANH ESP2 (!B) [cross] — d=29.4cm, nhường ESP4: ESP4 ĐÃ QUA điểm xung đột (-15.0cm) -> ưu tiên cho nó thoát
+[    293.50s] >>> CHO ESP1 ĐI TIẾP (!K) — 2 xe SONG SONG NGƯỢC HƯỚNG (chỉ lướt qua nhau)
+[    293.95s] >>> PHANH ESP8 (!B) [cross] — d=29.8cm, nhường ESP5: ESP5 ĐÃ QUA điểm xung đột (-13.4cm) -> ưu tiên cho nó thoát
+[    294.65s] >>> CHO ESP8 ĐI TIẾP (!K) — vuông góc: đã cách 40.0cm >= 40.0cm
+[    295.20s] >>> CHO ESP2 ĐI TIẾP (!K) — vuông góc: đã cách 40.9cm >= 40.0cm
+[    298.90s] >>> PHANH ESP4 (!B) [cross] — d=28.7cm, nhường ESP3: cách điểm xung đột 24.1cm > 15.6cm

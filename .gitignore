@@ -1,0 +1,14 @@
+# Môi trường Python
+.venv/
+.venv-linux/
+__pycache__/
+*.pyc
+
+# File build của ROS 2
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Sinh ra khi chạy
+logs/
+crash_log.txt

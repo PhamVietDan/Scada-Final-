@@ -1,0 +1,22 @@
+﻿key,name,value,unit,note
+completion_offered,Hoàn thành trên tổng đơn đã phát,87.85046728971963,%,Bao gồm cả đơn chờ và đơn đang thực hiện trong mẫu số.
+dispatch_wait,Chờ giao xe trung bình,14.215957446809938,s,
+execution,Thực hiện lệnh trung bình (giao xe → trả xong),24.161170212768543,s,
+pickup_wait,Thời gian từ phát đơn đến bắt đầu bốc,22.775531914895875,s,
+fulfillment_after_pickup,Thời gian từ bắt đầu bốc đến trả xong,15.6015957446826,s,
+makespan,Tổng thời gian hoàn thành tác vụ (MakespanT),,s,Không áp dụng cho đơn ngẫu nhiên liên tục; cần kịch bản có tập đơn cho trước.
+throughput,Thông lượng hệ thống (Throughput),1127.9999999998724,đơn/giờ,Số đơn đã trả đúng ô (xác nhận RFID) sau khi thao tác trả hàng kết thúc / thời gian phiên.
+response,Thời gian đáp ứng dịch vụ trung bình,38.37712765957848,s,Từ lúc đơn xuất hiện tới khi trả xong đúng ô; đơn ngẫu nhiên xuất hiện khi trạm bổ sung sau nhận đơn trước.
+empty_distance,Quãng đường chạy không tải,11747.8125,cm,Chỉ đo xe từ bãi/điểm trả trước tới trạm nhận.
+total_distance,Tổng quãng đường di chuyển,23715.0,cm,"Hành trình THẬT của thân xe (robot số), cả đội."
+success,Tỷ lệ phân loại thành công,100.0,%,"Đơn trả đúng, không hủy/timeout / đơn ĐÃ CÓ KẾT QUẢ (94 đúng + 0 lỗi; lỗi: không có). Không tính đơn còn dở lúc kết thúc phiên."
+pending,Số đơn đang dở lúc kết thúc phiên,5,đơn,"Đơn xe đã bốc nhưng chưa trả xong khi phiên dừng — chưa có kết quả, không phải lỗi."
+trip_distance,Độ dài hành trình trung bình,236.32978723404256,cm/chuyến,Một chuyến: bãi/ô trả trước → trạm nhận → ô trả mới; chỉ chuyến đã trả đúng.
+stretch,Hệ số kéo dài hành trình,1.62132170951007,lần,Hành trình thực / đường Manhattan không vật cản qua trạm nhận.
+compute,Thời gian tính toán trung bình mỗi bước,0.03551535000011086,ms,"Chỉ phân công nhiệm vụ và tìm đường / số chu kỳ logic; không tính mô phỏng vật lý, ghi record hay thống kê."
+replans,Số lần tái lập kế hoạch,0,lần,Chỉ đếm khi tuyến đã lập gặp xung đột MỚI về đặt chỗ hoặc xe chắn/phanh.
+deadlock,Tỷ lệ tắc nghẽn (deadlock),0.0,%,Tình huống xác nhận khoá vòng chờ hoặc không có đường / tình huống chờ đã quan sát.
+disconnect_rate,Xác suất disconnect,"{""probability_pct"": 0.0, ""frequency_per_robot_hour"": 0.0, ""reconnect_pct"": null}",,Lần online→offline (watchdog server) / lượt kiểm tra xe online.
+disconnected_robots,Số xe rớt mạng và thời gian rớt mạng lâu nhất,"{""robots"": 0, ""longest_s"": 0.0}",,Đếm xe từng chuyển online→offline; thời gian theo đồng hồ mô phỏng.
+density,Mức tập trung mật độ robot trên map,14.668750000000456,%,Tỷ trọng robot·giây ở vùng tập trung nhất trong 9 vùng.
+station_load,Mức tải trung bình của trạm,2.8715909090905942,%,Trung bình tỷ lệ thời gian trạm đang nhận/trả hàng / thời gian phiên.

@@ -1,0 +1,95 @@
+{
+  "map": {
+    "kind": "standard",
+    "n": 11
+  },
+  "robot_count": 8,
+  "algorithm": "ca_pso",
+  "local_avoidance": true,
+  "safe_planning": true,
+  "slot_pacing": false,
+  "duration_s": 300.0,
+  "seed": 1,
+  "params": {
+    "cell_cm": 15.0,
+    "vehicle_width_cm": 8.7,
+    "vehicle_length_cm": 10.0,
+    "localization_from_rear_cm": 3.5,
+    "speed_cm_s": 25.0,
+    "acceleration_cm_s2": 200.0,
+    "turn_deg_s": 90.0,
+    "pickup_s": 2.0,
+    "drop_s": 2.0,
+    "brake_stop_cm": 30.0,
+    "brake_release_cm": 40.0,
+    "deadlock_s": 40.0,
+    "deadlock_policy": "cycle",
+    "deadlock_cycle_s": 2.0,
+    "deadlock_abort": true,
+    "motion_delay_pct": 0.0,
+    "comm_fail_pct": 0.0,
+    "comm_recover_pct": 100.0,
+    "comm_model": "ack",
+    "comm_timeout_margin_s": 1.3,
+    "perfect_localization": false,
+    "hung_timeout_s": 30.0,
+    "stop_on_collision": true
+  },
+  "target_orders": 0,
+  "log_level": "events",
+  "record_every": 1,
+  "demo_outage": false,
+  "session_name": "1_28_12_2026",
+  "started_at": "2026-12-28T09:09:10.493947+07:00",
+  "storage_root": "C:\\Users\\Admin\\Downloads\\software_v2 (1)\\sim_runs",
+  "robots": [
+    [
+      "ESP1",
+      0,
+      0,
+      "N"
+    ],
+    [
+      "ESP2",
+      3,
+      0,
+      "N"
+    ],
+    [
+      "ESP3",
+      6,
+      0,
+      "N"
+    ],
+    [
+      "ESP4",
+      9,
+      0,
+      "N"
+    ],
+    [
+      "ESP5",
+      1,
+      10,
+      "S"
+    ],
+    [
+      "ESP6",
+      4,
+      10,
+      "S"
+    ],
+    [
+      "ESP7",
+      7,
+      10,
+      "S"
+    ],
+    [
+      "ESP8",
+      10,
+      10,
+      "S"
+    ]
+  ]
+}

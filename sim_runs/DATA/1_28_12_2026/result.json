@@ -1,0 +1,4044 @@
+{
+  "reason": "duration",
+  "ticks": 6000,
+  "tick_ms": 50,
+  "sim_s": 300.0,
+  "wall_s": 2.653981799999997,
+  "acceleration": 113.0377005599663,
+  "system": "ours",
+  "algorithm": "ca_pso",
+  "local_avoidance": true,
+  "safe_planning": true,
+  "slot_pacing": false,
+  "perfect_localization": false,
+  "hung_timeout_s": 30.0,
+  "comm_model": "ack",
+  "deadlock_policy": "cycle",
+  "comm_timeout_margin_s": 1.3,
+  "progress_timeout_s": 2.35,
+  "false_comm_lost": 0,
+  "algorithm_label": "CA* + PSO cải tiến (hệ của nhóm) + tránh va chạm cục bộ",
+  "seed": 1,
+  "robots": 8,
+  "demo_outage": false,
+  "grid_n": 11,
+  "noise_label": "Mức 0 (không nhiễu)",
+  "motion_delay_pct": 0.0,
+  "comm_fail_pct": 0.0,
+  "comm_recover_pct": 100.0,
+  "step_ticks": 20,
+  "delivered": 95,
+  "throughput_per_h": 1140.0,
+  "dispatch_wait_s": 14.215957446809938,
+  "execution_s": 24.161170212768543,
+  "completion_pct": 87.85046728971963,
+  "target_orders": 0,
+  "makespan_s": null,
+  "ave_task_wait_s": 22.775531914895875,
+  "ave_task_accom_s": 38.37712765957848,
+  "collision": null,
+  "collided": false,
+  "time_to_collision_s": null,
+  "min_center_distance_cm": 15.0,
+  "compute_ms_per_tick": 0.03551535000011086,
+  "replans": 0,
+  "total_distance_m": 237.15,
+  "avg_distance_per_robot_m": 29.64375,
+  "batches": 223,
+  "brake_cmd": 120,
+  "release_cmd": 119,
+  "brake_decisions": 120,
+  "distance_releases": 117,
+  "deadlock_breaks": 0,
+  "deadlock_aborts": 0,
+  "probes": 0,
+  "comm_lost": 0,
+  "hung_events": 0,
+  "rejoins": 0,
+  "abort_cmd": 0,
+  "motion_delay_events": 0,
+  "ave_mo_delay_n": 0.0,
+  "max_mo_delay_n": 0,
+  "disconnect_events": 0,
+  "ave_comm_lost_n": 0.0,
+  "max_comm_lost_n": 0,
+  "max_comm_lost_steps": 0.0,
+  "held_down": 0,
+  "held_up": 0,
+  "dropped_down": 0,
+  "failed_up": 0,
+  "desync_max_cm": 0.0,
+  "desync_mean_cm": 0.0,
+  "deadlock_episodes": 0,
+  "robots_final": [
+    {
+      "name": "ESP1",
+      "x": 0.0,
+      "y": 0.688,
+      "heading": "S",
+      "odometer_m": 31.996875,
+      "server_state": "TO_PICKUP",
+      "delivered": 11
+    },
+    {
+      "name": "ESP2",
+      "x": 4.0,
+      "y": 10.0,
+      "heading": "N",
+      "odometer_m": 29.85,
+      "server_state": "TO_DELIVERY",
+      "delivered": 12
+    },
+    {
+      "name": "ESP3",
+      "x": 8.0,
+      "y": 6.0,
+      "heading": "E",
+      "odometer_m": 27.3,
+      "server_state": "DROPPING",
+      "delivered": 12
+    },
+    {
+      "name": "ESP4",
+      "x": 9.0,
+      "y": 7.604,
+      "heading": "S",
+      "odometer_m": 27.359375,
+      "server_state": "TO_PICKUP",
+      "delivered": 12
+    },
+    {
+      "name": "ESP5",
+      "x": 1.0,
+      "y": 10.0,
+      "heading": "N",
+      "odometer_m": 32.1,
+      "server_state": "PICKING",
+      "delivered": 13
+    },
+    {
+      "name": "ESP6",
+      "x": 6.0,
+      "y": 7.188,
+      "heading": "S",
+      "odometer_m": 27.121875,
+      "server_state": "TO_DELIVERY",
+      "delivered": 12
+    },
+    {
+      "name": "ESP7",
+      "x": 4.0,
+      "y": 0.0,
+      "heading": "E",
+      "odometer_m": 29.55,
+      "server_state": "TO_DELIVERY",
+      "delivered": 11
+    },
+    {
+      "name": "ESP8",
+      "x": 5.479,
+      "y": 3.0,
+      "heading": "E",
+      "odometer_m": 31.871875,
+      "server_state": "TO_PICKUP",
+      "delivered": 12
+    }
+  ],
+  "statistics": {
+    "version": 2,
+    "mode": "simlab",
+    "ended": true,
+    "metrics": [
+      {
+        "key": "completion_offered",
+        "name": "Hoàn thành trên tổng đơn đã phát",
+        "value": 87.85046728971963,
+        "unit": "%",
+        "note": "Bao gồm cả đơn chờ và đơn đang thực hiện trong mẫu số."
+      },
+      {
+        "key": "dispatch_wait",
+        "name": "Chờ giao xe trung bình",
+        "value": 14.215957446809938,
+        "unit": "s",
+        "note": ""
+      },
+      {
+        "key": "execution",
+        "name": "Thực hiện lệnh trung bình (giao xe → trả xong)",
+        "value": 24.161170212768543,
+        "unit": "s",
+        "note": ""
+      },
+      {
+        "key": "pickup_wait",
+        "name": "Thời gian từ phát đơn đến bắt đầu bốc",
+        "value": 22.775531914895875,
+        "unit": "s",
+        "note": ""
+      },
+      {
+        "key": "fulfillment_after_pickup",
+        "name": "Thời gian từ bắt đầu bốc đến trả xong",
+        "value": 15.6015957446826,
+        "unit": "s",
+        "note": ""
+      },
+      {
+        "key": "makespan",
+        "name": "Tổng thời gian hoàn thành tác vụ (MakespanT)",
+        "value": null,
+        "unit": "s",
+        "note": "Không áp dụng cho đơn ngẫu nhiên liên tục; cần kịch bản có tập đơn cho trước."
+      },
+      {
+        "key": "throughput",
+        "name": "Thông lượng hệ thống (Throughput)",
+        "value": 1127.9999999998724,
+        "unit": "đơn/giờ",
+        "note": "Số đơn đã trả đúng ô (xác nhận RFID) sau khi thao tác trả hàng kết thúc / thời gian phiên."
+      },
+      {
+        "key": "response",
+        "name": "Thời gian đáp ứng dịch vụ trung bình",
+        "value": 38.37712765957848,
+        "unit": "s",
+        "note": "Từ lúc đơn xuất hiện tới khi trả xong đúng ô; đơn ngẫu nhiên xuất hiện khi trạm bổ sung sau nhận đơn trước."
+      },
+      {
+        "key": "empty_distance",
+        "name": "Quãng đường chạy không tải",
+        "value": 11747.8125,
+        "unit": "cm",
+        "note": "Chỉ đo xe từ bãi/điểm trả trước tới trạm nhận."
+      },
+      {
+        "key": "total_distance",
+        "name": "Tổng quãng đường di chuyển",
+        "value": 23715.0,
+        "unit": "cm",
+        "note": "Hành trình THẬT của thân xe (robot số), cả đội."
+      },
+      {
+        "key": "success",
+        "name": "Tỷ lệ phân loại thành công",
+        "value": 100.0,
+        "unit": "%",
+        "note": "Đơn trả đúng, không hủy/timeout / đơn ĐÃ CÓ KẾT QUẢ (94 đúng + 0 lỗi; lỗi: không có). Không tính đơn còn dở lúc kết thúc phiên."
+      },
+      {
+        "key": "pending",
+        "name": "Số đơn đang dở lúc kết thúc phiên",
+        "value": 5,
+        "unit": "đơn",
+        "note": "Đơn xe đã bốc nhưng chưa trả xong khi phiên dừng — chưa có kết quả, không phải lỗi."
+      },
+      {
+        "key": "trip_distance",
+        "name": "Độ dài hành trình trung bình",
+        "value": 236.32978723404256,
+        "unit": "cm/chuyến",
+        "note": "Một chuyến: bãi/ô trả trước → trạm nhận → ô trả mới; chỉ chuyến đã trả đúng."
+      },
+      {
+        "key": "stretch",
+        "name": "Hệ số kéo dài hành trình",
+        "value": 1.62132170951007,
+        "unit": "lần",
+        "note": "Hành trình thực / đường Manhattan không vật cản qua trạm nhận."
+      },
+      {
+        "key": "compute",
+        "name": "Thời gian tính toán trung bình mỗi bước",
+        "value": 0.03551535000011086,
+        "unit": "ms",
+        "note": "Chỉ phân công nhiệm vụ và tìm đường / số chu kỳ logic; không tính mô phỏng vật lý, ghi record hay thống kê."
+      },
+      {
+        "key": "replans",
+        "name": "Số lần tái lập kế hoạch",
+        "value": 0,
+        "unit": "lần",
+        "note": "Chỉ đếm khi tuyến đã lập gặp xung đột MỚI về đặt chỗ hoặc xe chắn/phanh."
+      },
+      {
+        "key": "deadlock",
+        "name": "Tỷ lệ tắc nghẽn (deadlock)",
+        "value": 0.0,
+        "unit": "%",
+        "note": "Tình huống xác nhận khoá vòng chờ hoặc không có đường / tình huống chờ đã quan sát."
+      },
+      {
+        "key": "disconnect_rate",
+        "name": "Xác suất disconnect",
+        "value": {
+          "probability_pct": 0.0,
+          "frequency_per_robot_hour": 0.0,
+          "reconnect_pct": null
+        },
+        "unit": "",
+        "note": "Lần online→offline (watchdog server) / lượt kiểm tra xe online."
+      },
+      {
+        "key": "disconnected_robots",
+        "name": "Số xe rớt mạng và thời gian rớt mạng lâu nhất",
+        "value": {
+          "robots": 0,
+          "longest_s": 0.0
+        },
+        "unit": "",
+        "note": "Đếm xe từng chuyển online→offline; thời gian theo đồng hồ mô phỏng."
+      },
+      {
+        "key": "density",
+        "name": "Mức tập trung mật độ robot trên map",
+        "value": 14.668750000000456,
+        "unit": "%",
+        "note": "Tỷ trọng robot·giây ở vùng tập trung nhất trong 9 vùng."
+      },
+      {
+        "key": "station_load",
+        "name": "Mức tải trung bình của trạm",
+        "value": 2.8715909090905942,
+        "unit": "%",
+        "note": "Trung bình tỷ lệ thời gian trạm đang nhận/trả hàng / thời gian phiên."
+      }
+    ],
+    "robots": [
+      {
+        "name": "ESP1",
+        "distance_cm": 3199.6875,
+        "empty_distance_cm": 1879.6874999999998,
+        "completed": 11,
+        "failed": 0,
+        "disconnects": 0,
+        "longest_disconnect_s": 0.0,
+        "replans": 0,
+        "delivered_orders": 11,
+        "average_trip_cm": 272.72727272727275,
+        "stretch_factor": 1.375127145581691
+      },
+      {
+        "name": "ESP2",
+        "distance_cm": 2985.0,
+        "empty_distance_cm": 1409.9999999999998,
+        "completed": 12,
+        "failed": 0,
+        "disconnects": 0,
+        "longest_disconnect_s": 0.0,
+        "replans": 0,
+        "delivered_orders": 12,
+        "average_trip_cm": 228.75,
+        "stretch_factor": 1.749819624819625
+      },
+      {
+        "name": "ESP3",
+        "distance_cm": 2730.0,
+        "empty_distance_cm": 1110.0,
+        "completed": 11,
+        "failed": 0,
+        "disconnects": 0,
+        "longest_disconnect_s": 0.0,
+        "replans": 0,
+        "delivered_orders": 11,
+        "average_trip_cm": 225.0,
+        "stretch_factor": 1.8273448773448775
+      },
+      {
+        "name": "ESP4",
+        "distance_cm": 2735.9374999999995,
+        "empty_distance_cm": 1265.9374999999998,
+        "completed": 12,
+        "failed": 0,
+        "disconnects": 0,
+        "longest_disconnect_s": 0.0,
+        "replans": 0,
+        "delivered_orders": 12,
+        "average_trip_cm": 221.24999999999997,
+        "stretch_factor": 1.6553751803751802
+      },
+      {
+        "name": "ESP5",
+        "distance_cm": 3210.0,
+        "empty_distance_cm": 1529.9999999999998,
+        "completed": 13,
+        "failed": 0,
+        "disconnects": 0,
+        "longest_disconnect_s": 0.0,
+        "replans": 0,
+        "delivered_orders": 13,
+        "average_trip_cm": 234.23076923076923,
+        "stretch_factor": 1.6647467916698688
+      },
+      {
+        "name": "ESP6",
+        "distance_cm": 2712.1874999999995,
+        "empty_distance_cm": 1380.0,
+        "completed": 12,
+        "failed": 0,
+        "disconnects": 0,
+        "longest_disconnect_s": 0.0,
+        "replans": 0,
+        "delivered_orders": 12,
+        "average_trip_cm": 206.24999999999997,
+        "stretch_factor": 1.6667328042328038
+      },
+      {
+        "name": "ESP7",
+        "distance_cm": 2955.0,
+        "empty_distance_cm": 1425.0000000000002,
+        "completed": 11,
+        "failed": 0,
+        "disconnects": 0,
+        "longest_disconnect_s": 0.0,
+        "replans": 0,
+        "delivered_orders": 11,
+        "average_trip_cm": 249.54545454545453,
+        "stretch_factor": 1.6214230214230214
+      },
+      {
+        "name": "ESP8",
+        "distance_cm": 3187.1875,
+        "empty_distance_cm": 1747.1875000000002,
+        "completed": 12,
+        "failed": 0,
+        "disconnects": 0,
+        "longest_disconnect_s": 0.0,
+        "replans": 0,
+        "delivered_orders": 12,
+        "average_trip_cm": 256.25,
+        "stretch_factor": 1.4030463001051237
+      }
+    ],
+    "stations": [
+      {
+        "kind": "pickup",
+        "x": 0,
+        "y": 0,
+        "busy_s": 20.550000000000157,
+        "utilization_pct": 6.849999999999278
+      },
+      {
+        "kind": "pickup",
+        "x": 3,
+        "y": 0,
+        "busy_s": 22.600000000000186,
+        "utilization_pct": 7.533333333332544
+      },
+      {
+        "kind": "pickup",
+        "x": 6,
+        "y": 0,
+        "busy_s": 22.600000000000186,
+        "utilization_pct": 7.533333333332544
+      },
+      {
+        "kind": "pickup",
+        "x": 9,
+        "y": 0,
+        "busy_s": 22.600000000000186,
+        "utilization_pct": 7.533333333332544
+      },
+      {
+        "kind": "pickup",
+        "x": 1,
+        "y": 10,
+        "busy_s": 25.150000000000222,
+        "utilization_pct": 8.383333333332459
+      },
+      {
+        "kind": "pickup",
+        "x": 4,
+        "y": 10,
+        "busy_s": 24.650000000000215,
+        "utilization_pct": 8.216666666665809
+      },
+      {
+        "kind": "pickup",
+        "x": 7,
+        "y": 10,
+        "busy_s": 22.600000000000186,
+        "utilization_pct": 7.533333333332544
+      },
+      {
+        "kind": "pickup",
+        "x": 10,
+        "y": 10,
+        "busy_s": 24.650000000000215,
+        "utilization_pct": 8.216666666665809
+      },
+      {
+        "kind": "delivery",
+        "x": 2,
+        "y": 1,
+        "busy_s": 0,
+        "utilization_pct": 0.0
+      },
+      {
+        "kind": "delivery",
+        "x": 8,
+        "y": 4,
+        "busy_s": 0,
+        "utilization_pct": 0.0
+      },
+      {
+        "kind": "delivery",
+        "x": 2,
+        "y": 7,
+        "busy_s": 10.25000000000001,
+        "utilization_pct": 3.416666666666284
+      },
+      {
+        "kind": "delivery",
+        "x": 1,
+        "y": 2,
+        "busy_s": 8.199999999999982,
+        "utilization_pct": 2.733333333333018
+      },
+      {
+        "kind": "delivery",
+        "x": 9,
+        "y": 5,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 1,
+        "y": 8,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 3,
+        "y": 2,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 7,
+        "y": 5,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 3,
+        "y": 8,
+        "busy_s": 8.199999999999982,
+        "utilization_pct": 2.733333333333018
+      },
+      {
+        "kind": "delivery",
+        "x": 2,
+        "y": 3,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 8,
+        "y": 6,
+        "busy_s": 7.099999999999983,
+        "utilization_pct": 2.366666666666393
+      },
+      {
+        "kind": "delivery",
+        "x": 2,
+        "y": 9,
+        "busy_s": 2.0500000000000007,
+        "utilization_pct": 0.6833333333332562
+      },
+      {
+        "kind": "delivery",
+        "x": 5,
+        "y": 1,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 5,
+        "y": 4,
+        "busy_s": 2.0500000000000007,
+        "utilization_pct": 0.6833333333332562
+      },
+      {
+        "kind": "delivery",
+        "x": 5,
+        "y": 7,
+        "busy_s": 2.0500000000000007,
+        "utilization_pct": 0.6833333333332562
+      },
+      {
+        "kind": "delivery",
+        "x": 4,
+        "y": 2,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 6,
+        "y": 5,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 4,
+        "y": 8,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 6,
+        "y": 2,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 4,
+        "y": 5,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 6,
+        "y": 8,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 5,
+        "y": 3,
+        "busy_s": 12.30000000000004,
+        "utilization_pct": 4.09999999999955
+      },
+      {
+        "kind": "delivery",
+        "x": 5,
+        "y": 6,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 5,
+        "y": 9,
+        "busy_s": 12.30000000000004,
+        "utilization_pct": 4.09999999999955
+      },
+      {
+        "kind": "delivery",
+        "x": 8,
+        "y": 1,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 2,
+        "y": 4,
+        "busy_s": 0,
+        "utilization_pct": 0.0
+      },
+      {
+        "kind": "delivery",
+        "x": 8,
+        "y": 7,
+        "busy_s": 2.0500000000000007,
+        "utilization_pct": 0.6833333333332562
+      },
+      {
+        "kind": "delivery",
+        "x": 7,
+        "y": 2,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 3,
+        "y": 5,
+        "busy_s": 6.149999999999986,
+        "utilization_pct": 2.0499999999997636
+      },
+      {
+        "kind": "delivery",
+        "x": 7,
+        "y": 8,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 9,
+        "y": 2,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 1,
+        "y": 5,
+        "busy_s": 8.199999999999982,
+        "utilization_pct": 2.733333333333018
+      },
+      {
+        "kind": "delivery",
+        "x": 9,
+        "y": 8,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 8,
+        "y": 3,
+        "busy_s": 8.199999999999982,
+        "utilization_pct": 2.733333333333018
+      },
+      {
+        "kind": "delivery",
+        "x": 2,
+        "y": 6,
+        "busy_s": 4.099999999999993,
+        "utilization_pct": 1.3666666666665097
+      },
+      {
+        "kind": "delivery",
+        "x": 8,
+        "y": 9,
+        "busy_s": 8.199999999999982,
+        "utilization_pct": 2.733333333333018
+      }
+    ],
+    "devices": {
+      "robots": [
+        {
+          "name": "ESP1",
+          "state": "TO_PICKUP",
+          "online": true,
+          "x": 0,
+          "y": 1,
+          "heading": "S",
+          "braked": false,
+          "tx_total": null,
+          "tx_success": null,
+          "tx_fail": null,
+          "fail_pct": null,
+          "last_sample_at": null,
+          "note": "Mô phỏng: không có bộ đếm ESP-NOW thật"
+        },
+        {
+          "name": "ESP2",
+          "state": "TO_DELIVERY",
+          "online": true,
+          "x": 4,
+          "y": 10,
+          "heading": "N",
+          "braked": false,
+          "tx_total": null,
+          "tx_success": null,
+          "tx_fail": null,
+          "fail_pct": null,
+          "last_sample_at": null,
+          "note": "Mô phỏng: không có bộ đếm ESP-NOW thật"
+        },
+        {
+          "name": "ESP3",
+          "state": "DROPPING",
+          "online": true,
+          "x": 8,
+          "y": 6,
+          "heading": "E",
+          "braked": false,
+          "tx_total": null,
+          "tx_success": null,
+          "tx_fail": null,
+          "fail_pct": null,
+          "last_sample_at": null,
+          "note": "Mô phỏng: không có bộ đếm ESP-NOW thật"
+        },
+        {
+          "name": "ESP4",
+          "state": "TO_PICKUP",
+          "online": true,
+          "x": 9,
+          "y": 8,
+          "heading": "S",
+          "braked": true,
+          "tx_total": null,
+          "tx_success": null,
+          "tx_fail": null,
+          "fail_pct": null,
+          "last_sample_at": null,
+          "note": "Mô phỏng: không có bộ đếm ESP-NOW thật"
+        },
+        {
+          "name": "ESP5",
+          "state": "PICKING",
+          "online": true,
+          "x": 1,
+          "y": 10,
+          "heading": "N",
+          "braked": false,
+          "tx_total": null,
+          "tx_success": null,
+          "tx_fail": null,
+          "fail_pct": null,
+          "last_sample_at": null,
+          "note": "Mô phỏng: không có bộ đếm ESP-NOW thật"
+        },
+        {
+          "name": "ESP6",
+          "state": "TO_DELIVERY",
+          "online": true,
+          "x": 6,
+          "y": 8,
+          "heading": "S",
+          "braked": false,
+          "tx_total": null,
+          "tx_success": null,
+          "tx_fail": null,
+          "fail_pct": null,
+          "last_sample_at": null,
+          "note": "Mô phỏng: không có bộ đếm ESP-NOW thật"
+        },
+        {
+          "name": "ESP7",
+          "state": "TO_DELIVERY",
+          "online": true,
+          "x": 4,
+          "y": 0,
+          "heading": "E",
+          "braked": false,
+          "tx_total": null,
+          "tx_success": null,
+          "tx_fail": null,
+          "fail_pct": null,
+          "last_sample_at": null,
+          "note": "Mô phỏng: không có bộ đếm ESP-NOW thật"
+        },
+        {
+          "name": "ESP8",
+          "state": "TO_PICKUP",
+          "online": true,
+          "x": 5,
+          "y": 3,
+          "heading": "E",
+          "braked": false,
+          "tx_total": null,
+          "tx_success": null,
+          "tx_fail": null,
+          "fail_pct": null,
+          "last_sample_at": null,
+          "note": "Mô phỏng: không có bộ đếm ESP-NOW thật"
+        }
+      ],
+      "robot_states": [
+        {
+          "name": "ESP1",
+          "state": "DROPPING",
+          "seconds": 22.550000000000185
+        },
+        {
+          "name": "ESP1",
+          "state": "IDLE",
+          "seconds": 0.7500000000000001
+        },
+        {
+          "name": "ESP1",
+          "state": "PICKING",
+          "seconds": 20.550000000000157
+        },
+        {
+          "name": "ESP1",
+          "state": "TO_DELIVERY",
+          "seconds": 125.54999999999501
+        },
+        {
+          "name": "ESP1",
+          "state": "TO_PICKUP",
+          "seconds": 130.59999999999545
+        },
+        {
+          "name": "ESP2",
+          "state": "DROPPING",
+          "seconds": 24.600000000000215
+        },
+        {
+          "name": "ESP2",
+          "state": "IDLE",
+          "seconds": 0.6
+        },
+        {
+          "name": "ESP2",
+          "state": "PICKING",
+          "seconds": 24.650000000000215
+        },
+        {
+          "name": "ESP2",
+          "state": "TO_DELIVERY",
+          "seconds": 144.39999999999858
+        },
+        {
+          "name": "ESP2",
+          "state": "TO_PICKUP",
+          "seconds": 105.74999999999613
+        },
+        {
+          "name": "ESP3",
+          "state": "DROPPING",
+          "seconds": 23.5000000000002
+        },
+        {
+          "name": "ESP3",
+          "state": "IDLE",
+          "seconds": 0.5499999999999999
+        },
+        {
+          "name": "ESP3",
+          "state": "PICKING",
+          "seconds": 22.600000000000186
+        },
+        {
+          "name": "ESP3",
+          "state": "TO_DELIVERY",
+          "seconds": 174.20000000000536
+        },
+        {
+          "name": "ESP3",
+          "state": "TO_PICKUP",
+          "seconds": 79.14999999999765
+        },
+        {
+          "name": "ESP4",
+          "state": "DROPPING",
+          "seconds": 24.600000000000215
+        },
+        {
+          "name": "ESP4",
+          "state": "IDLE",
+          "seconds": 0.6
+        },
+        {
+          "name": "ESP4",
+          "state": "PICKING",
+          "seconds": 22.600000000000186
+        },
+        {
+          "name": "ESP4",
+          "state": "TO_DELIVERY",
+          "seconds": 153.2500000000006
+        },
+        {
+          "name": "ESP4",
+          "state": "TO_PICKUP",
+          "seconds": 98.94999999999652
+        },
+        {
+          "name": "ESP5",
+          "state": "DROPPING",
+          "seconds": 26.650000000000244
+        },
+        {
+          "name": "ESP5",
+          "state": "IDLE",
+          "seconds": 0.9500000000000003
+        },
+        {
+          "name": "ESP5",
+          "state": "PICKING",
+          "seconds": 25.150000000000222
+        },
+        {
+          "name": "ESP5",
+          "state": "TO_DELIVERY",
+          "seconds": 138.84999999999732
+        },
+        {
+          "name": "ESP5",
+          "state": "TO_PICKUP",
+          "seconds": 108.39999999999598
+        },
+        {
+          "name": "ESP6",
+          "state": "DROPPING",
+          "seconds": 24.600000000000215
+        },
+        {
+          "name": "ESP6",
+          "state": "IDLE",
+          "seconds": 0.9000000000000002
+        },
+        {
+          "name": "ESP6",
+          "state": "PICKING",
+          "seconds": 24.650000000000215
+        },
+        {
+          "name": "ESP6",
+          "state": "TO_DELIVERY",
+          "seconds": 131.99999999999577
+        },
+        {
+          "name": "ESP6",
+          "state": "TO_PICKUP",
+          "seconds": 117.84999999999545
+        },
+        {
+          "name": "ESP7",
+          "state": "DROPPING",
+          "seconds": 22.550000000000185
+        },
+        {
+          "name": "ESP7",
+          "state": "IDLE",
+          "seconds": 0.5499999999999999
+        },
+        {
+          "name": "ESP7",
+          "state": "PICKING",
+          "seconds": 22.600000000000186
+        },
+        {
+          "name": "ESP7",
+          "state": "TO_DELIVERY",
+          "seconds": 121.84999999999522
+        },
+        {
+          "name": "ESP7",
+          "state": "TO_PICKUP",
+          "seconds": 132.44999999999587
+        },
+        {
+          "name": "ESP8",
+          "state": "DROPPING",
+          "seconds": 24.600000000000215
+        },
+        {
+          "name": "ESP8",
+          "state": "IDLE",
+          "seconds": 0.6
+        },
+        {
+          "name": "ESP8",
+          "state": "PICKING",
+          "seconds": 22.600000000000186
+        },
+        {
+          "name": "ESP8",
+          "state": "TO_DELIVERY",
+          "seconds": 123.14999999999515
+        },
+        {
+          "name": "ESP8",
+          "state": "TO_PICKUP",
+          "seconds": 129.0499999999951
+        }
+      ],
+      "gateways": []
+    },
+    "density": [
+      {
+        "region": "1,1",
+        "robot_seconds": 288.60000000003134,
+        "average_robots": 0.9619999999999956,
+        "share_pct": 12.025000000000118
+      },
+      {
+        "region": "1,2",
+        "robot_seconds": 146.6499999999991,
+        "average_robots": 0.488833333333275,
+        "share_pct": 6.1104166666660245
+      },
+      {
+        "region": "1,3",
+        "robot_seconds": 343.65000000004386,
+        "average_robots": 1.1455000000000166,
+        "share_pct": 14.318750000000412
+      },
+      {
+        "region": "2,1",
+        "robot_seconds": 333.1500000000415,
+        "average_robots": 1.1105000000000127,
+        "share_pct": 13.881250000000355
+      },
+      {
+        "region": "2,2",
+        "robot_seconds": 159.75000000000207,
+        "average_robots": 0.5324999999999467,
+        "share_pct": 6.656249999999428
+      },
+      {
+        "region": "2,3",
+        "robot_seconds": 312.30000000003673,
+        "average_robots": 1.0410000000000046,
+        "share_pct": 13.012500000000244
+      },
+      {
+        "region": "3,1",
+        "robot_seconds": 352.05000000004577,
+        "average_robots": 1.1735000000000197,
+        "share_pct": 14.668750000000456
+      },
+      {
+        "region": "3,2",
+        "robot_seconds": 160.7000000000023,
+        "average_robots": 0.5356666666666137,
+        "share_pct": 6.695833333332766
+      },
+      {
+        "region": "3,3",
+        "robot_seconds": 303.15000000003465,
+        "average_robots": 1.0105000000000013,
+        "share_pct": 12.631250000000193
+      }
+    ],
+    "trips": [
+      {
+        "robot": "ESP1",
+        "origin": [
+          0,
+          0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-1",
+        "created_s": 0.0,
+        "assigned_s": 0.05,
+        "finished_s": 6.349999999999985,
+        "queue_s": 0.05,
+        "execution_s": 6.299999999999986,
+        "destination": [
+          1,
+          2
+        ],
+        "expected_code": 2,
+        "actual_code": 2,
+        "response_s": 6.349999999999985,
+        "wait_s": 0.05,
+        "distance_cm": 44.999999999999986,
+        "shortest_cm": 45.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          1,
+          10
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-1",
+        "created_s": 0.0,
+        "assigned_s": 0.05,
+        "finished_s": 9.900000000000006,
+        "queue_s": 0.05,
+        "execution_s": 9.850000000000005,
+        "destination": [
+          5,
+          9
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 9.900000000000006,
+        "wait_s": 0.05,
+        "distance_cm": 105.00000000000009,
+        "shortest_cm": 75.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          6,
+          0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-1",
+        "created_s": 0.0,
+        "assigned_s": 0.05,
+        "finished_s": 10.450000000000014,
+        "queue_s": 0.05,
+        "execution_s": 10.400000000000013,
+        "destination": [
+          4,
+          2
+        ],
+        "expected_code": 6,
+        "actual_code": 6,
+        "response_s": 10.450000000000014,
+        "wait_s": 0.05,
+        "distance_cm": 89.99999999999999,
+        "shortest_cm": 60.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          7,
+          10
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-1",
+        "created_s": 0.0,
+        "assigned_s": 0.05,
+        "finished_s": 14.000000000000064,
+        "queue_s": 0.05,
+        "execution_s": 13.950000000000063,
+        "destination": [
+          5,
+          6
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 14.000000000000064,
+        "wait_s": 0.05,
+        "distance_cm": 150.00000000000014,
+        "shortest_cm": 90.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          9,
+          0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-1",
+        "created_s": 0.0,
+        "assigned_s": 0.05,
+        "finished_s": 14.600000000000072,
+        "queue_s": 0.05,
+        "execution_s": 14.550000000000072,
+        "destination": [
+          8,
+          3
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 14.600000000000072,
+        "wait_s": 0.05,
+        "distance_cm": 120.00000000000011,
+        "shortest_cm": 60.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          4,
+          10
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-1",
+        "created_s": 0.0,
+        "assigned_s": 0.05,
+        "finished_s": 15.000000000000078,
+        "queue_s": 0.05,
+        "execution_s": 14.950000000000077,
+        "destination": [
+          9,
+          8
+        ],
+        "expected_code": 11,
+        "actual_code": 11,
+        "response_s": 15.000000000000078,
+        "wait_s": 0.05,
+        "distance_cm": 135.0000000000001,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          3,
+          0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-1",
+        "created_s": 0.0,
+        "assigned_s": 0.05,
+        "finished_s": 20.600000000000158,
+        "queue_s": 0.05,
+        "execution_s": 20.550000000000157,
+        "destination": [
+          7,
+          2
+        ],
+        "expected_code": 10,
+        "actual_code": 10,
+        "response_s": 20.600000000000158,
+        "wait_s": 0.05,
+        "distance_cm": 210.00000000000003,
+        "shortest_cm": 90.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          10,
+          10
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-1",
+        "created_s": 0.0,
+        "assigned_s": 0.05,
+        "finished_s": 22.500000000000185,
+        "queue_s": 0.05,
+        "execution_s": 22.450000000000184,
+        "destination": [
+          9,
+          2
+        ],
+        "expected_code": 11,
+        "actual_code": 11,
+        "response_s": 22.500000000000185,
+        "wait_s": 0.05,
+        "distance_cm": 195.0000000000002,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          1.0,
+          2.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-2",
+        "created_s": 0.05,
+        "assigned_s": 6.399999999999985,
+        "finished_s": 25.60000000000023,
+        "queue_s": 6.349999999999985,
+        "execution_s": 19.200000000000244,
+        "destination": [
+          2,
+          6
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 25.550000000000228,
+        "wait_s": 13.100000000000051,
+        "distance_cm": 224.99999999999994,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          5.0,
+          9.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-2",
+        "created_s": 0.05,
+        "assigned_s": 9.950000000000006,
+        "finished_s": 36.35000000000007,
+        "queue_s": 9.900000000000006,
+        "execution_s": 26.400000000000066,
+        "destination": [
+          4,
+          8
+        ],
+        "expected_code": 6,
+        "actual_code": 6,
+        "response_s": 36.300000000000075,
+        "wait_s": 17.85000000000012,
+        "distance_cm": 299.9999999999999,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          9.0,
+          8.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-2",
+        "created_s": 0.05,
+        "assigned_s": 15.050000000000079,
+        "finished_s": 36.80000000000005,
+        "queue_s": 15.000000000000078,
+        "execution_s": 21.749999999999968,
+        "destination": [
+          6,
+          5
+        ],
+        "expected_code": 6,
+        "actual_code": 6,
+        "response_s": 36.75000000000005,
+        "wait_s": 21.150000000000166,
+        "distance_cm": 179.99999999999955,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          5.0,
+          6.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-2",
+        "created_s": 0.05,
+        "assigned_s": 14.050000000000065,
+        "finished_s": 37.000000000000036,
+        "queue_s": 14.000000000000064,
+        "execution_s": 22.94999999999997,
+        "destination": [
+          7,
+          2
+        ],
+        "expected_code": 10,
+        "actual_code": 10,
+        "response_s": 36.95000000000004,
+        "wait_s": 26.850000000000247,
+        "distance_cm": 239.99999999999997,
+        "shortest_cm": 210.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          8.0,
+          3.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-2",
+        "created_s": 0.05,
+        "assigned_s": 14.650000000000073,
+        "finished_s": 45.04999999999958,
+        "queue_s": 14.600000000000072,
+        "execution_s": 30.399999999999505,
+        "destination": [
+          4,
+          2
+        ],
+        "expected_code": 6,
+        "actual_code": 6,
+        "response_s": 44.99999999999958,
+        "wait_s": 19.900000000000148,
+        "distance_cm": 194.9999999999996,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          7.0,
+          2.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-2",
+        "created_s": 0.05,
+        "assigned_s": 20.65000000000016,
+        "finished_s": 48.69999999999937,
+        "queue_s": 20.600000000000158,
+        "execution_s": 28.049999999999212,
+        "destination": [
+          1,
+          8
+        ],
+        "expected_code": 2,
+        "actual_code": 2,
+        "response_s": 48.64999999999937,
+        "wait_s": 29.750000000000288,
+        "distance_cm": 360.0,
+        "shortest_cm": 240.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          9.0,
+          2.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-2",
+        "created_s": 0.05,
+        "assigned_s": 22.550000000000185,
+        "finished_s": 49.04999999999935,
+        "queue_s": 22.500000000000185,
+        "execution_s": 26.499999999999165,
+        "destination": [
+          3,
+          8
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 48.99999999999935,
+        "wait_s": 37.10000000000003,
+        "distance_cm": 330.0,
+        "shortest_cm": 270.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          4.0,
+          8.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-3",
+        "created_s": 17.90000000000012,
+        "assigned_s": 36.40000000000007,
+        "finished_s": 58.6999999999988,
+        "queue_s": 18.49999999999995,
+        "execution_s": 22.299999999998732,
+        "destination": [
+          2,
+          7
+        ],
+        "expected_code": 1,
+        "actual_code": 1,
+        "response_s": 40.79999999999868,
+        "wait_s": 22.8999999999997,
+        "distance_cm": 255.00000000000006,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          4.0,
+          2.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-2",
+        "created_s": 0.05,
+        "assigned_s": 10.500000000000014,
+        "finished_s": 61.39999999999865,
+        "queue_s": 10.450000000000014,
+        "execution_s": 50.899999999998634,
+        "destination": [
+          7,
+          5
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 61.34999999999865,
+        "wait_s": 16.6000000000001,
+        "distance_cm": 270.00000000000006,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          2.0,
+          6.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-3",
+        "created_s": 13.150000000000052,
+        "assigned_s": 25.65000000000023,
+        "finished_s": 63.049999999998555,
+        "queue_s": 12.500000000000178,
+        "execution_s": 37.39999999999833,
+        "destination": [
+          5,
+          3
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 49.8999999999985,
+        "wait_s": 32.99999999999946,
+        "distance_cm": 420.00000000000006,
+        "shortest_cm": 240.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          1.0,
+          8.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-3",
+        "created_s": 29.80000000000029,
+        "assigned_s": 48.74999999999937,
+        "finished_s": 69.64999999999819,
+        "queue_s": 18.94999999999908,
+        "execution_s": 20.89999999999882,
+        "destination": [
+          2,
+          7
+        ],
+        "expected_code": 1,
+        "actual_code": 1,
+        "response_s": 39.8499999999979,
+        "wait_s": 29.199999999998496,
+        "distance_cm": 210.0,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          2.0,
+          7.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-4",
+        "created_s": 40.79999999999982,
+        "assigned_s": 58.7499999999988,
+        "finished_s": 74.39999999999792,
+        "queue_s": 17.94999999999898,
+        "execution_s": 15.649999999999118,
+        "destination": [
+          5,
+          9
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 33.5999999999981,
+        "wait_s": 21.749999999998764,
+        "distance_cm": 165.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          7.0,
+          2.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-3",
+        "created_s": 26.900000000000247,
+        "assigned_s": 37.05000000000003,
+        "finished_s": 76.19999999999781,
+        "queue_s": 10.149999999999785,
+        "execution_s": 39.14999999999778,
+        "destination": [
+          4,
+          5
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 49.29999999999757,
+        "wait_s": 39.19999999999814,
+        "distance_cm": 240.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          4.0,
+          2.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-3",
+        "created_s": 19.95000000000015,
+        "assigned_s": 45.099999999999575,
+        "finished_s": 81.19999999999753,
+        "queue_s": 25.149999999999427,
+        "execution_s": 36.099999999997955,
+        "destination": [
+          8,
+          6
+        ],
+        "expected_code": 4,
+        "actual_code": 4,
+        "response_s": 61.249999999997385,
+        "wait_s": 44.699999999998326,
+        "distance_cm": 360.00000000000006,
+        "shortest_cm": 210.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          6.0,
+          5.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-3",
+        "created_s": 21.200000000000166,
+        "assigned_s": 36.850000000000044,
+        "finished_s": 85.84999999999727,
+        "queue_s": 15.649999999999878,
+        "execution_s": 48.99999999999722,
+        "destination": [
+          8,
+          9
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 64.6499999999971,
+        "wait_s": 48.09999999999804,
+        "distance_cm": 240.0000000000001,
+        "shortest_cm": 120.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          7.0,
+          5.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-3",
+        "created_s": 16.6500000000001,
+        "assigned_s": 61.449999999998646,
+        "finished_s": 86.09999999999725,
+        "queue_s": 44.79999999999855,
+        "execution_s": 24.649999999998606,
+        "destination": [
+          6,
+          2
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 69.44999999999715,
+        "wait_s": 55.84999999999792,
+        "distance_cm": 269.99999999999994,
+        "shortest_cm": 120.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          5.0,
+          3.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-4",
+        "created_s": 46.149999999999515,
+        "assigned_s": 63.09999999999855,
+        "finished_s": 89.59999999999705,
+        "queue_s": 16.949999999999037,
+        "execution_s": 26.4999999999985,
+        "destination": [
+          5,
+          3
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 43.44999999999754,
+        "wait_s": 27.799999999998427,
+        "distance_cm": 270.0,
+        "shortest_cm": 240.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          3.0,
+          8.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-3",
+        "created_s": 37.15000000000003,
+        "assigned_s": 49.09999999999935,
+        "finished_s": 92.94999999999686,
+        "queue_s": 11.94999999999932,
+        "execution_s": 43.849999999997515,
+        "destination": [
+          6,
+          5
+        ],
+        "expected_code": 6,
+        "actual_code": 6,
+        "response_s": 55.799999999996835,
+        "wait_s": 35.749999999997975,
+        "distance_cm": 420.0,
+        "shortest_cm": 270.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          2.0,
+          7.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-4",
+        "created_s": 58.999999999998785,
+        "assigned_s": 69.69999999999818,
+        "finished_s": 94.39999999999678,
+        "queue_s": 10.699999999999399,
+        "execution_s": 24.699999999998596,
+        "destination": [
+          4,
+          8
+        ],
+        "expected_code": 6,
+        "actual_code": 6,
+        "response_s": 35.399999999997995,
+        "wait_s": 21.799999999998768,
+        "distance_cm": 225.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          6.0,
+          2.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-4",
+        "created_s": 72.49999999999802,
+        "assigned_s": 86.14999999999725,
+        "finished_s": 100.59999999999643,
+        "queue_s": 13.649999999999224,
+        "execution_s": 14.449999999999179,
+        "destination": [
+          5,
+          4
+        ],
+        "expected_code": 5,
+        "actual_code": 5,
+        "response_s": 28.099999999998403,
+        "wait_s": 15.099999999999142,
+        "distance_cm": 135.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          5.0,
+          9.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-5",
+        "created_s": 62.54999999999858,
+        "assigned_s": 74.7499999999979,
+        "finished_s": 101.64999999999637,
+        "queue_s": 12.199999999999314,
+        "execution_s": 26.89999999999847,
+        "destination": [
+          1,
+          8
+        ],
+        "expected_code": 2,
+        "actual_code": 2,
+        "response_s": 39.099999999997785,
+        "wait_s": 25.499999999998558,
+        "distance_cm": 285.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          8.0,
+          6.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-4",
+        "created_s": 64.64999999999847,
+        "assigned_s": 81.24999999999753,
+        "finished_s": 105.94999999999612,
+        "queue_s": 16.599999999999056,
+        "execution_s": 24.699999999998596,
+        "destination": [
+          8,
+          3
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 41.29999999999765,
+        "wait_s": 22.199999999998738,
+        "distance_cm": 225.0,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          4.0,
+          5.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-4",
+        "created_s": 66.09999999999839,
+        "assigned_s": 76.24999999999781,
+        "finished_s": 107.999999999996,
+        "queue_s": 10.149999999999423,
+        "execution_s": 31.749999999998195,
+        "destination": [
+          5,
+          1
+        ],
+        "expected_code": 5,
+        "actual_code": 5,
+        "response_s": 41.89999999999762,
+        "wait_s": 18.699999999998937,
+        "distance_cm": 464.9999999999999,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          8.0,
+          9.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-4",
+        "created_s": 69.2999999999982,
+        "assigned_s": 85.89999999999726,
+        "finished_s": 111.24999999999582,
+        "queue_s": 16.599999999999056,
+        "execution_s": 25.34999999999856,
+        "destination": [
+          3,
+          8
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 41.949999999997615,
+        "wait_s": 22.749999999998707,
+        "distance_cm": 180.0,
+        "shortest_cm": 120.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          5.0,
+          3.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-5",
+        "created_s": 73.94999999999794,
+        "assigned_s": 89.64999999999705,
+        "finished_s": 111.99999999999578,
+        "queue_s": 15.699999999999108,
+        "execution_s": 22.34999999999873,
+        "destination": [
+          5,
+          3
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 38.04999999999784,
+        "wait_s": 25.599999999998545,
+        "distance_cm": 270.0,
+        "shortest_cm": 240.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          1.0,
+          8.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-6",
+        "created_s": 88.04999999999714,
+        "assigned_s": 101.69999999999636,
+        "finished_s": 118.5499999999954,
+        "queue_s": 13.649999999999224,
+        "execution_s": 16.849999999999042,
+        "destination": [
+          1,
+          5
+        ],
+        "expected_code": 11,
+        "actual_code": 11,
+        "response_s": 30.499999999998266,
+        "wait_s": 15.099999999999142,
+        "distance_cm": 195.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          5.0,
+          4.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-5",
+        "created_s": 87.59999999999717,
+        "assigned_s": 100.64999999999642,
+        "finished_s": 119.09999999999538,
+        "queue_s": 13.049999999999258,
+        "execution_s": 18.44999999999895,
+        "destination": [
+          8,
+          3
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 31.49999999999821,
+        "wait_s": 20.999999999998806,
+        "distance_cm": 210.0,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          8.0,
+          3.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-5",
+        "created_s": 86.84999999999721,
+        "assigned_s": 105.99999999999612,
+        "finished_s": 119.84999999999533,
+        "queue_s": 19.14999999999891,
+        "execution_s": 13.849999999999213,
+        "destination": [
+          8,
+          1
+        ],
+        "expected_code": 9,
+        "actual_code": 9,
+        "response_s": 32.999999999998124,
+        "wait_s": 22.949999999998695,
+        "distance_cm": 120.0,
+        "shortest_cm": 90.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          4.0,
+          8.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-5",
+        "created_s": 80.79999999999755,
+        "assigned_s": 94.44999999999678,
+        "finished_s": 120.84999999999528,
+        "queue_s": 13.649999999999224,
+        "execution_s": 26.3999999999985,
+        "destination": [
+          2,
+          7
+        ],
+        "expected_code": 1,
+        "actual_code": 1,
+        "response_s": 40.04999999999772,
+        "wait_s": 18.249999999998963,
+        "distance_cm": 195.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          6.0,
+          5.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-4",
+        "created_s": 72.899999999998,
+        "assigned_s": 92.99999999999686,
+        "finished_s": 123.8499999999951,
+        "queue_s": 20.099999999998857,
+        "execution_s": 30.849999999998246,
+        "destination": [
+          7,
+          5
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 50.949999999997104,
+        "wait_s": 33.94999999999807,
+        "distance_cm": 375.0,
+        "shortest_cm": 255.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          3.0,
+          8.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-5",
+        "created_s": 92.04999999999691,
+        "assigned_s": 111.5999999999958,
+        "finished_s": 134.19999999999627,
+        "queue_s": 19.54999999999889,
+        "execution_s": 22.600000000000463,
+        "destination": [
+          8,
+          9
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 42.14999999999935,
+        "wait_s": 31.099999999998232,
+        "distance_cm": 210.0,
+        "shortest_cm": 120.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          5.0,
+          1.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-5",
+        "created_s": 84.79999999999733,
+        "assigned_s": 108.049999999996,
+        "finished_s": 134.64999999999637,
+        "queue_s": 23.24999999999868,
+        "execution_s": 26.600000000000364,
+        "destination": [
+          4,
+          5
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 49.84999999999904,
+        "wait_s": 26.449999999998496,
+        "distance_cm": 225.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          5.0,
+          3.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-6",
+        "created_s": 99.54999999999649,
+        "assigned_s": 112.04999999999578,
+        "finished_s": 136.89999999999688,
+        "queue_s": 12.49999999999929,
+        "execution_s": 24.850000000001103,
+        "destination": [
+          5,
+          3
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 37.35000000000039,
+        "wait_s": 22.199999999998738,
+        "distance_cm": 270.0,
+        "shortest_cm": 240.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          2.0,
+          7.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-6",
+        "created_s": 99.04999999999652,
+        "assigned_s": 120.89999999999527,
+        "finished_s": 139.89999999999756,
+        "queue_s": 21.849999999998758,
+        "execution_s": 19.000000000002288,
+        "destination": [
+          3,
+          5
+        ],
+        "expected_code": 10,
+        "actual_code": 10,
+        "response_s": 40.850000000001046,
+        "wait_s": 30.74999999999875,
+        "distance_cm": 195.0,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          1.0,
+          5.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-7",
+        "created_s": 103.14999999999628,
+        "assigned_s": 118.5999999999954,
+        "finished_s": 141.04999999999782,
+        "queue_s": 15.449999999999122,
+        "execution_s": 22.45000000000242,
+        "destination": [
+          5,
+          9
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 37.90000000000154,
+        "wait_s": 26.049999999998846,
+        "distance_cm": 180.0,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          8.0,
+          1.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-6",
+        "created_s": 109.7999999999959,
+        "assigned_s": 119.89999999999533,
+        "finished_s": 144.99999999999872,
+        "queue_s": 10.099999999999426,
+        "execution_s": 25.10000000000339,
+        "destination": [
+          5,
+          1
+        ],
+        "expected_code": 5,
+        "actual_code": 5,
+        "response_s": 35.20000000000282,
+        "wait_s": 19.24999999999919,
+        "distance_cm": 195.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          7.0,
+          5.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-5",
+        "created_s": 106.84999999999607,
+        "assigned_s": 123.8999999999951,
+        "finished_s": 150.09999999999988,
+        "queue_s": 17.04999999999903,
+        "execution_s": 26.200000000004778,
+        "destination": [
+          7,
+          8
+        ],
+        "expected_code": 10,
+        "actual_code": 10,
+        "response_s": 43.25000000000381,
+        "wait_s": 26.55000000000001,
+        "distance_cm": 225.0,
+        "shortest_cm": 195.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          8.0,
+          3.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-6",
+        "created_s": 108.59999999999597,
+        "assigned_s": 119.14999999999537,
+        "finished_s": 154.2000000000008,
+        "queue_s": 10.5499999999994,
+        "execution_s": 35.05000000000544,
+        "destination": [
+          1,
+          2
+        ],
+        "expected_code": 2,
+        "actual_code": 2,
+        "response_s": 45.60000000000484,
+        "wait_s": 22.19999999999952,
+        "distance_cm": 390.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          8.0,
+          9.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-6",
+        "created_s": 123.14999999999515,
+        "assigned_s": 134.24999999999628,
+        "finished_s": 156.60000000000136,
+        "queue_s": 11.100000000001131,
+        "execution_s": 22.350000000005082,
+        "destination": [
+          8,
+          6
+        ],
+        "expected_code": 4,
+        "actual_code": 4,
+        "response_s": 33.45000000000621,
+        "wait_s": 21.60000000000352,
+        "distance_cm": 225.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          4.0,
+          5.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-6",
+        "created_s": 111.24999999999582,
+        "assigned_s": 134.69999999999638,
+        "finished_s": 163.850000000003,
+        "queue_s": 23.450000000000557,
+        "execution_s": 29.150000000006628,
+        "destination": [
+          1,
+          5
+        ],
+        "expected_code": 11,
+        "actual_code": 11,
+        "response_s": 52.600000000007185,
+        "wait_s": 39.400000000004184,
+        "distance_cm": 375.0,
+        "shortest_cm": 195.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          7.0,
+          8.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-6",
+        "created_s": 133.39999999999608,
+        "assigned_s": 150.1499999999999,
+        "finished_s": 166.4000000000036,
+        "queue_s": 16.75000000000381,
+        "execution_s": 16.250000000003695,
+        "destination": [
+          6,
+          8
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 33.0000000000075,
+        "wait_s": 22.30000000000507,
+        "distance_cm": 165.0,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          5.0,
+          9.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-8",
+        "created_s": 129.19999999999513,
+        "assigned_s": 141.09999999999783,
+        "finished_s": 167.05000000000373,
+        "queue_s": 11.900000000002706,
+        "execution_s": 25.9500000000059,
+        "destination": [
+          2,
+          3
+        ],
+        "expected_code": 4,
+        "actual_code": 4,
+        "response_s": 37.850000000008606,
+        "wait_s": 22.850000000005195,
+        "distance_cm": 315.0,
+        "shortest_cm": 195.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          3.0,
+          5.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-7",
+        "created_s": 129.79999999999526,
+        "assigned_s": 139.94999999999757,
+        "finished_s": 168.05000000000396,
+        "queue_s": 10.150000000002308,
+        "execution_s": 28.10000000000639,
+        "destination": [
+          2,
+          9
+        ],
+        "expected_code": 4,
+        "actual_code": 4,
+        "response_s": 38.2500000000087,
+        "wait_s": 22.200000000005048,
+        "distance_cm": 315.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          5.0,
+          1.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-7",
+        "created_s": 129.0499999999951,
+        "assigned_s": 145.04999999999873,
+        "finished_s": 170.30000000000447,
+        "queue_s": 16.000000000003638,
+        "execution_s": 25.25000000000574,
+        "destination": [
+          7,
+          2
+        ],
+        "expected_code": 10,
+        "actual_code": 10,
+        "response_s": 41.25000000000938,
+        "wait_s": 28.85000000000656,
+        "distance_cm": 255.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          5.0,
+          3.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-7",
+        "created_s": 121.74999999999523,
+        "assigned_s": 136.9499999999969,
+        "finished_s": 184.30000000000766,
+        "queue_s": 15.200000000001666,
+        "execution_s": 47.350000000010766,
+        "destination": [
+          3,
+          2
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 62.55000000001243,
+        "wait_s": 33.25000000000577,
+        "distance_cm": 525.0,
+        "shortest_cm": 195.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          8.0,
+          6.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-7",
+        "created_s": 144.74999999999866,
+        "assigned_s": 156.65000000000137,
+        "finished_s": 184.35000000000767,
+        "queue_s": 11.900000000002706,
+        "execution_s": 27.7000000000063,
+        "destination": [
+          9,
+          5
+        ],
+        "expected_code": 2,
+        "actual_code": 2,
+        "response_s": 39.600000000009004,
+        "wait_s": 21.000000000004775,
+        "distance_cm": 270.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          1.0,
+          2.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-7",
+        "created_s": 130.7999999999955,
+        "assigned_s": 154.25000000000082,
+        "finished_s": 185.25000000000787,
+        "queue_s": 23.450000000005332,
+        "execution_s": 31.00000000000705,
+        "destination": [
+          1,
+          2
+        ],
+        "expected_code": 2,
+        "actual_code": 2,
+        "response_s": 54.45000000001238,
+        "wait_s": 33.8500000000077,
+        "distance_cm": 270.0,
+        "shortest_cm": 210.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          6.0,
+          8.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-7",
+        "created_s": 155.70000000000115,
+        "assigned_s": 166.4500000000036,
+        "finished_s": 186.15000000000808,
+        "queue_s": 10.750000000002444,
+        "execution_s": 19.70000000000448,
+        "destination": [
+          6,
+          8
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 30.450000000006924,
+        "wait_s": 19.30000000000439,
+        "distance_cm": 240.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          1.0,
+          5.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-7",
+        "created_s": 150.65,
+        "assigned_s": 163.90000000000302,
+        "finished_s": 187.35000000000835,
+        "queue_s": 13.250000000003013,
+        "execution_s": 23.450000000005332,
+        "destination": [
+          5,
+          1
+        ],
+        "expected_code": 5,
+        "actual_code": 5,
+        "response_s": 36.700000000008345,
+        "wait_s": 21.20000000000482,
+        "distance_cm": 240.0,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          2.0,
+          9.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-8",
+        "created_s": 152.0000000000003,
+        "assigned_s": 168.10000000000397,
+        "finished_s": 188.35000000000858,
+        "queue_s": 16.10000000000366,
+        "execution_s": 20.250000000004604,
+        "destination": [
+          4,
+          8
+        ],
+        "expected_code": 6,
+        "actual_code": 6,
+        "response_s": 36.350000000008265,
+        "wait_s": 19.30000000000439,
+        "distance_cm": 165.0,
+        "shortest_cm": 75.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          7.0,
+          2.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-8",
+        "created_s": 157.90000000000165,
+        "assigned_s": 170.35000000000448,
+        "finished_s": 189.55000000000885,
+        "queue_s": 12.45000000000283,
+        "execution_s": 19.200000000004366,
+        "destination": [
+          8,
+          1
+        ],
+        "expected_code": 9,
+        "actual_code": 9,
+        "response_s": 31.650000000007196,
+        "wait_s": 21.60000000000491,
+        "distance_cm": 150.0,
+        "shortest_cm": 90.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          2.0,
+          3.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-9",
+        "created_s": 152.05000000000032,
+        "assigned_s": 167.10000000000375,
+        "finished_s": 201.80000000001164,
+        "queue_s": 15.050000000003422,
+        "execution_s": 34.70000000000789,
+        "destination": [
+          5,
+          9
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 49.75000000001131,
+        "wait_s": 36.25000000000824,
+        "distance_cm": 375.0,
+        "shortest_cm": 195.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          4.0,
+          8.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-9",
+        "created_s": 171.3000000000047,
+        "assigned_s": 188.4000000000086,
+        "finished_s": 204.10000000001216,
+        "queue_s": 17.100000000003888,
+        "execution_s": 15.70000000000357,
+        "destination": [
+          5,
+          6
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 32.80000000000746,
+        "wait_s": 18.550000000004218,
+        "distance_cm": 135.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          5.0,
+          1.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-8",
+        "created_s": 171.85000000000483,
+        "assigned_s": 187.40000000000836,
+        "finished_s": 205.35000000001244,
+        "queue_s": 15.550000000003536,
+        "execution_s": 17.95000000000408,
+        "destination": [
+          2,
+          3
+        ],
+        "expected_code": 4,
+        "actual_code": 4,
+        "response_s": 33.50000000000762,
+        "wait_s": 18.750000000004263,
+        "distance_cm": 165.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          1.0,
+          2.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-8",
+        "created_s": 164.6500000000032,
+        "assigned_s": 185.30000000000788,
+        "finished_s": 206.25000000001265,
+        "queue_s": 20.650000000004695,
+        "execution_s": 20.950000000004763,
+        "destination": [
+          9,
+          2
+        ],
+        "expected_code": 11,
+        "actual_code": 11,
+        "response_s": 41.60000000000946,
+        "wait_s": 28.600000000006503,
+        "distance_cm": 240.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          9.0,
+          5.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-8",
+        "created_s": 165.75000000000344,
+        "assigned_s": 184.40000000000768,
+        "finished_s": 207.55000000001294,
+        "queue_s": 18.65000000000424,
+        "execution_s": 23.150000000005264,
+        "destination": [
+          7,
+          8
+        ],
+        "expected_code": 10,
+        "actual_code": 10,
+        "response_s": 41.800000000009504,
+        "wait_s": 26.600000000006048,
+        "distance_cm": 255.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          6.0,
+          8.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-8",
+        "created_s": 175.00000000000554,
+        "assigned_s": 186.2000000000081,
+        "finished_s": 209.9500000000135,
+        "queue_s": 11.200000000002547,
+        "execution_s": 23.7500000000054,
+        "destination": [
+          9,
+          8
+        ],
+        "expected_code": 11,
+        "actual_code": 11,
+        "response_s": 34.95000000000795,
+        "wait_s": 26.65000000000606,
+        "distance_cm": 284.9999999999998,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          3.0,
+          2.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-8",
+        "created_s": 155.000000000001,
+        "assigned_s": 184.35000000000767,
+        "finished_s": 210.95000000001372,
+        "queue_s": 29.350000000006673,
+        "execution_s": 26.600000000006048,
+        "destination": [
+          4,
+          5
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 55.95000000001272,
+        "wait_s": 34.900000000007935,
+        "distance_cm": 210.0,
+        "shortest_cm": 210.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          8.0,
+          1.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-9",
+        "created_s": 179.50000000000657,
+        "assigned_s": 189.60000000000886,
+        "finished_s": 219.60000000001568,
+        "queue_s": 10.100000000002296,
+        "execution_s": 30.00000000000682,
+        "destination": [
+          9,
+          5
+        ],
+        "expected_code": 2,
+        "actual_code": 2,
+        "response_s": 40.10000000000912,
+        "wait_s": 18.60000000000423,
+        "distance_cm": 285.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          7.0,
+          8.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-9",
+        "created_s": 192.3500000000095,
+        "assigned_s": 207.60000000001295,
+        "finished_s": 222.00000000001623,
+        "queue_s": 15.250000000003467,
+        "execution_s": 14.400000000003274,
+        "destination": [
+          2,
+          7
+        ],
+        "expected_code": 1,
+        "actual_code": 1,
+        "response_s": 29.65000000000674,
+        "wait_s": 16.700000000003797,
+        "distance_cm": 150.0,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          9.0,
+          2.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-9",
+        "created_s": 193.2500000000097,
+        "assigned_s": 206.30000000001266,
+        "finished_s": 225.450000000017,
+        "queue_s": 13.050000000002967,
+        "execution_s": 19.150000000004354,
+        "destination": [
+          6,
+          2
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 32.20000000000732,
+        "wait_s": 18.60000000000423,
+        "distance_cm": 195.0,
+        "shortest_cm": 105.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          5.0,
+          6.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-10",
+        "created_s": 189.85000000000892,
+        "assigned_s": 204.15000000001217,
+        "finished_s": 227.80000000001755,
+        "queue_s": 14.300000000003251,
+        "execution_s": 23.650000000005377,
+        "destination": [
+          3,
+          5
+        ],
+        "expected_code": 10,
+        "actual_code": 10,
+        "response_s": 37.95000000000863,
+        "wait_s": 27.100000000006162,
+        "distance_cm": 225.0,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          2.0,
+          3.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-9",
+        "created_s": 190.6000000000091,
+        "assigned_s": 205.40000000001245,
+        "finished_s": 227.85000000001756,
+        "queue_s": 14.800000000003365,
+        "execution_s": 22.450000000005105,
+        "destination": [
+          8,
+          3
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 37.25000000000847,
+        "wait_s": 24.10000000000548,
+        "distance_cm": 180.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          5.0,
+          9.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-10",
+        "created_s": 188.30000000000857,
+        "assigned_s": 201.85000000001165,
+        "finished_s": 229.15000000001785,
+        "queue_s": 13.550000000003081,
+        "execution_s": 27.300000000006207,
+        "destination": [
+          5,
+          7
+        ],
+        "expected_code": 5,
+        "actual_code": 5,
+        "response_s": 40.85000000000929,
+        "wait_s": 21.50000000000489,
+        "distance_cm": 300.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          9.0,
+          8.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-9",
+        "created_s": 201.6500000000116,
+        "assigned_s": 210.0000000000135,
+        "finished_s": 229.4000000000179,
+        "queue_s": 8.350000000001899,
+        "execution_s": 19.40000000000441,
+        "destination": [
+          8,
+          7
+        ],
+        "expected_code": 9,
+        "actual_code": 9,
+        "response_s": 27.75000000000631,
+        "wait_s": 17.100000000003888,
+        "distance_cm": 180.0,
+        "shortest_cm": 120.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          4.0,
+          5.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-9",
+        "created_s": 189.90000000000893,
+        "assigned_s": 211.00000000001373,
+        "finished_s": 234.95000000001917,
+        "queue_s": 21.100000000004798,
+        "execution_s": 23.950000000005446,
+        "destination": [
+          1,
+          5
+        ],
+        "expected_code": 11,
+        "actual_code": 11,
+        "response_s": 45.05000000001024,
+        "wait_s": 34.95000000000795,
+        "distance_cm": 315.0,
+        "shortest_cm": 225.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          9.0,
+          5.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-10",
+        "created_s": 198.1000000000108,
+        "assigned_s": 219.6500000000157,
+        "finished_s": 238.25000000001992,
+        "queue_s": 21.5500000000049,
+        "execution_s": 18.60000000000423,
+        "destination": [
+          7,
+          5
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 40.15000000000913,
+        "wait_s": 24.80000000000564,
+        "distance_cm": 209.99999999999977,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          2.0,
+          7.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-10",
+        "created_s": 209.05000000001328,
+        "assigned_s": 222.05000000001624,
+        "finished_s": 242.90000000002098,
+        "queue_s": 13.000000000002956,
+        "execution_s": 20.85000000000474,
+        "destination": [
+          8,
+          9
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 33.8500000000077,
+        "wait_s": 22.70000000000516,
+        "distance_cm": 209.99999999999977,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          6.0,
+          2.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-10",
+        "created_s": 211.85000000001392,
+        "assigned_s": 225.50000000001702,
+        "finished_s": 245.30000000002153,
+        "queue_s": 13.650000000003104,
+        "execution_s": 19.800000000004502,
+        "destination": [
+          6,
+          2
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 33.450000000007606,
+        "wait_s": 15.100000000003433,
+        "distance_cm": 240.0,
+        "shortest_cm": 60.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          5.0,
+          7.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-11",
+        "created_s": 209.80000000001345,
+        "assigned_s": 229.20000000001787,
+        "finished_s": 247.20000000002196,
+        "queue_s": 19.40000000000441,
+        "execution_s": 18.000000000004093,
+        "destination": [
+          3,
+          8
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 37.400000000008504,
+        "wait_s": 25.000000000005684,
+        "distance_cm": 195.0,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          8.0,
+          3.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-10",
+        "created_s": 214.70000000001457,
+        "assigned_s": 227.90000000001757,
+        "finished_s": 248.2500000000222,
+        "queue_s": 13.200000000003001,
+        "execution_s": 20.350000000004627,
+        "destination": [
+          5,
+          3
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 33.55000000000763,
+        "wait_s": 22.900000000005207,
+        "distance_cm": 225.0,
+        "shortest_cm": 195.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          8.0,
+          7.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-10",
+        "created_s": 218.7500000000155,
+        "assigned_s": 229.45000000001792,
+        "finished_s": 255.7500000000239,
+        "queue_s": 10.700000000002433,
+        "execution_s": 26.30000000000598,
+        "destination": [
+          8,
+          6
+        ],
+        "expected_code": 4,
+        "actual_code": 4,
+        "response_s": 37.00000000000841,
+        "wait_s": 23.35000000000531,
+        "distance_cm": 255.0,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          3.0,
+          5.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-11",
+        "created_s": 216.95000000001508,
+        "assigned_s": 227.85000000001756,
+        "finished_s": 256.45000000002403,
+        "queue_s": 10.900000000002478,
+        "execution_s": 28.600000000006474,
+        "destination": [
+          6,
+          8
+        ],
+        "expected_code": 7,
+        "actual_code": 7,
+        "response_s": 39.50000000000895,
+        "wait_s": 19.450000000004422,
+        "distance_cm": 330.0,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          1.0,
+          5.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-10",
+        "created_s": 224.85000000001688,
+        "assigned_s": 235.00000000001918,
+        "finished_s": 256.55000000002406,
+        "queue_s": 10.150000000002308,
+        "execution_s": 21.55000000000487,
+        "destination": [
+          3,
+          2
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 31.70000000000718,
+        "wait_s": 18.700000000004252,
+        "distance_cm": 255.0,
+        "shortest_cm": 165.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          8.0,
+          9.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-11",
+        "created_s": 231.75000000001845,
+        "assigned_s": 242.950000000021,
+        "finished_s": 265.85000000002617,
+        "queue_s": 11.200000000002547,
+        "execution_s": 22.90000000000518,
+        "destination": [
+          8,
+          9
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 34.100000000007725,
+        "wait_s": 24.05000000000547,
+        "distance_cm": 180.0,
+        "shortest_cm": 60.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          7.0,
+          5.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-11",
+        "created_s": 222.90000000001643,
+        "assigned_s": 238.30000000001993,
+        "finished_s": 265.9000000000262,
+        "queue_s": 15.400000000003502,
+        "execution_s": 27.600000000006247,
+        "destination": [
+          8,
+          1
+        ],
+        "expected_code": 9,
+        "actual_code": 9,
+        "response_s": 43.00000000000975,
+        "wait_s": 23.35000000000531,
+        "distance_cm": 195.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          3.0,
+          8.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-12",
+        "created_s": 234.80000000001914,
+        "assigned_s": 247.25000000002197,
+        "finished_s": 272.5500000000277,
+        "queue_s": 12.45000000000283,
+        "execution_s": 25.300000000005724,
+        "destination": [
+          2,
+          7
+        ],
+        "expected_code": 1,
+        "actual_code": 1,
+        "response_s": 37.750000000008555,
+        "wait_s": 18.60000000000423,
+        "distance_cm": 210.0,
+        "shortest_cm": 120.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP3",
+        "origin": [
+          6.0,
+          2.0
+        ],
+        "pickup": [
+          6,
+          0
+        ],
+        "order_id": "6:0-11",
+        "created_s": 226.95000000001735,
+        "assigned_s": 245.35000000002154,
+        "finished_s": 275.5500000000284,
+        "queue_s": 18.400000000004184,
+        "execution_s": 30.20000000000684,
+        "destination": [
+          1,
+          2
+        ],
+        "expected_code": 2,
+        "actual_code": 2,
+        "response_s": 48.60000000001102,
+        "wait_s": 19.850000000004513,
+        "distance_cm": 165.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          8.0,
+          6.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-11",
+        "created_s": 242.1000000000208,
+        "assigned_s": 255.8000000000239,
+        "finished_s": 277.9500000000289,
+        "queue_s": 13.700000000003115,
+        "execution_s": 22.150000000005008,
+        "destination": [
+          5,
+          9
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 35.85000000000812,
+        "wait_s": 18.700000000004223,
+        "distance_cm": 270.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP2",
+        "origin": [
+          6.0,
+          8.0
+        ],
+        "pickup": [
+          4,
+          10
+        ],
+        "order_id": "4:10-12",
+        "created_s": 236.4000000000195,
+        "assigned_s": 256.50000000002404,
+        "finished_s": 279.45000000002926,
+        "queue_s": 20.100000000004542,
+        "execution_s": 22.95000000000522,
+        "destination": [
+          3,
+          5
+        ],
+        "expected_code": 10,
+        "actual_code": 10,
+        "response_s": 43.05000000000976,
+        "wait_s": 26.25000000000594,
+        "distance_cm": 180.0,
+        "shortest_cm": 150.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP7",
+        "origin": [
+          5.0,
+          3.0
+        ],
+        "pickup": [
+          3,
+          0
+        ],
+        "order_id": "3:0-11",
+        "created_s": 237.60000000001978,
+        "assigned_s": 248.3000000000222,
+        "finished_s": 280.65000000002954,
+        "queue_s": 10.700000000002433,
+        "execution_s": 32.35000000000733,
+        "destination": [
+          1,
+          5
+        ],
+        "expected_code": 11,
+        "actual_code": 11,
+        "response_s": 43.05000000000976,
+        "wait_s": 27.600000000006247,
+        "distance_cm": 240.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP1",
+        "origin": [
+          3.0,
+          2.0
+        ],
+        "pickup": [
+          0,
+          0
+        ],
+        "order_id": "0:0-11",
+        "created_s": 243.55000000002113,
+        "assigned_s": 256.8000000000241,
+        "finished_s": 281.65000000002976,
+        "queue_s": 13.250000000002984,
+        "execution_s": 24.85000000000565,
+        "destination": [
+          5,
+          3
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 38.100000000008635,
+        "wait_s": 21.80000000000493,
+        "distance_cm": 195.0,
+        "shortest_cm": 195.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP6",
+        "origin": [
+          8.0,
+          9.0
+        ],
+        "pickup": [
+          10,
+          10
+        ],
+        "order_id": "10:10-12",
+        "created_s": 260.800000000025,
+        "assigned_s": 265.9000000000262,
+        "finished_s": 284.8500000000305,
+        "queue_s": 5.10000000000116,
+        "execution_s": 18.95000000000431,
+        "destination": [
+          5,
+          6
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 24.05000000000547,
+        "wait_s": 8.300000000001887,
+        "distance_cm": 240.0,
+        "shortest_cm": 180.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP5",
+        "origin": [
+          2.0,
+          7.0
+        ],
+        "pickup": [
+          1,
+          10
+        ],
+        "order_id": "1:10-13",
+        "created_s": 253.40000000002337,
+        "assigned_s": 272.6000000000277,
+        "finished_s": 288.25000000003126,
+        "queue_s": 19.200000000004337,
+        "execution_s": 15.650000000003558,
+        "destination": [
+          2,
+          6
+        ],
+        "expected_code": 12,
+        "actual_code": 12,
+        "response_s": 34.850000000007896,
+        "wait_s": 23.0000000000052,
+        "distance_cm": 165.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP8",
+        "origin": [
+          5.0,
+          9.0
+        ],
+        "pickup": [
+          7,
+          10
+        ],
+        "order_id": "7:10-12",
+        "created_s": 255.8000000000239,
+        "assigned_s": 278.00000000002893,
+        "finished_s": 291.8500000000321,
+        "queue_s": 22.20000000000502,
+        "execution_s": 13.85000000000315,
+        "destination": [
+          3,
+          8
+        ],
+        "expected_code": 3,
+        "actual_code": 3,
+        "response_s": 36.05000000000817,
+        "wait_s": 25.400000000005747,
+        "distance_cm": 135.0,
+        "shortest_cm": 135.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      },
+      {
+        "robot": "ESP4",
+        "origin": [
+          8.0,
+          1.0
+        ],
+        "pickup": [
+          9,
+          0
+        ],
+        "order_id": "9:0-12",
+        "created_s": 246.25000000002174,
+        "assigned_s": 265.9500000000262,
+        "finished_s": 294.40000000003266,
+        "queue_s": 19.70000000000445,
+        "execution_s": 28.45000000000647,
+        "destination": [
+          5,
+          9
+        ],
+        "expected_code": 8,
+        "actual_code": 8,
+        "response_s": 48.15000000001092,
+        "wait_s": 27.950000000006327,
+        "distance_cm": 345.0,
+        "shortest_cm": 225.0,
+        "success": true,
+        "delivered_correct": true,
+        "fault": null,
+        "batch_id": null
+      }
+    ],
+    "plan_calls": 278,
+    "failed_plans": 85,
+    "cycles": 6000,
+    "calculation_context": {
+      "elapsed_s": 300.00000000003394,
+      "offered_orders": 107,
+      "collected_orders": 99,
+      "delivered_orders": 94,
+      "successful_orders": 94,
+      "failed_orders": 0,
+      "pending_orders": 5,
+      "active_orders": 5,
+      "wait_episodes": 138,
+      "deadlock_episodes": 0,
+      "online_checks": 48000,
+      "disconnect_events": 0,
+      "reconnect_events": 0,
+      "fault_counts": {}
+    }
+  },
+  "session": "1_28_12_2026",
+  "record_directory": "C:\\Users\\Admin\\Downloads\\software_v2 (1)\\sim_runs\\record\\1_28_12_2026"
+}

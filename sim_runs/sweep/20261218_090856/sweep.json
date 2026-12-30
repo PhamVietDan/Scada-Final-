@@ -1,0 +1,30 @@
+{
+  "created": "2026-12-18T09:08:56",
+  "robots": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    16
+  ],
+  "algorithms": [
+    "ca_pso",
+    "ca_pso_distance",
+    "ca_hungarian"
+  ],
+  "scenarios": [
+    "normal",
+    "outage"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "minutes": 10.0,
+  "noise_level": 0
+}

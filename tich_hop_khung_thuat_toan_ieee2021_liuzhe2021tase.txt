@@ -1,0 +1,163 @@
+# YÊU CẦU ĐẶC TẢ KỸ THUẬT: TÍCH HỢP KHUNG THUẬT TOÁN IEEE T-ASE 2021 VÀO HỆ THỐNG BENCHMARK
+
+---
+
+## 1. BỐI CẢNH VÀ NGUYÊN TẮC BẢO TOÀN HỆ THỐNG (GOLDEN RULES)
+
+Bạn là một AI Kỹ sư Phần mềm và Nghiên cứu Tối ưu hóa (Research & Optimization Engineer). Nhiệm vụ của bạn là tích hợp đầy đủ và tối ưu hóa khung thuật toán từ bài báo quốc tế:
+> **Zhe Liu et al., "Prediction, Planning, and Coordination of Thousand-Warehousing-Robot Networks With Motion and Communication Uncertainties", IEEE Transactions on Automation Science and Engineering (IEEE T-ASE 2021)**
+vào nền tảng Benchmark (`Benchmark_auth` / `sim_lab.py`) để làm đối chuẩn công bằng (baseline comparison) với thuật toán của nhóm (`ca_pso`).
+
+### NGUYÊN TẮC CỐT LÕI BẮT BUỘC TUÂN THỦ:
+1. **Bảo toàn lõi phần cứng thực (Zero Touch Real Core):**
+   - TUYỆT ĐỐI KHÔNG chỉnh sửa, không can thiệp vào bất kỳ tệp nào trong thư mục `core/` (đây là mã nguồn điều khiển phần cứng thật Mode REAL của nhóm).
+   - Mọi mã nguồn thuật toán của bài báo IEEE 2021 được triển khai độc lập tại tầng Benchmark (`algorithms/ieee2021_framework.py`, `simlab/algorithms.py`, `simlab/ui.py`).
+2. **Nguyên tắc Đối chuẩn Công bằng (Phương án 2 - Benchmark Extension Framework):**
+   - Khung thuật toán `ieee2021` phải vận hành độc lập theo đúng cơ chế nguyên bản của bài báo (không dùng ké logic của nhóm làm sai lệch bài báo, và ngược lại không được làm suy yếu hay can thiệp vào thuật toán `ca_pso` của nhóm).
+3. **Độ mở rộng và hiệu năng trên bản đồ lớn (Scalability Requirement):**
+   - Thuật toán phải chạy mượt mà trên bản đồ lớn kích thước 89x89, 120 robots, với thời lượng mô phỏng 60 phút (tương đương 72.000 tick logic) mà không bị nghẽn (hoàn thành chạy 60 phút mô phỏng trong vài phút máy tính).
+
+---
+
+## 2. ĐẶC TẢ KIẾN TRÚC 2 TẦNG CỦA THUẬT TOÁN IEEE 2021
+
+Khung thuật toán bài báo gồm 2 thành phần chính:
+
+### PHẦN 1: TẦNG PHÂN NHIỆM (IEEETaskAllocator)
+Triển khai lớp `IEEETaskAllocator` kế thừa từ giao diện allocator của hệ thống, tuân thủ Mục II & VI của bài báo:
+1. **Tiêu chuẩn C3 (Station Exclusion):**
+   - Một trạm lấy hàng (pickup node) hoặc trạm trả hàng (delivery node) chỉ được phục vụ tối đa 1 robot tại một thời điểm.
+   - Không được gán một trạm cho bất kỳ xe nào nếu trạm đó đang có xe dừng bốc/dỡ hàng HOẶC đang có một xe khác đã đặt mục tiêu hướng về trạm đó.
+2. **Tiêu chuẩn C4 (Waiting List Deferral):**
+   - Nếu một đơn hàng có trạm lấy/trả đang bị chiếm dụng (vi phạm C3), đơn hàng đó BẮT BUỘC phải được giữ lại trong danh sách chờ (Waiting Queue) của vòng lặp dispatch tiếp theo, không được hủy bỏ và không được gán bừa.
+3. **Phân nhiệm Tham lam theo Khoảng cách Mahalanobis / Topological Grid:**
+   - Với các đơn hàng hợp lệ thỏa mãn C3, chọn robot rảnh (idle) gần nhất theo khoảng cách Manhattan có tính hướng trên đồ thị lưới.
+
+---
+
+### PHẦN 2: TẦNG ĐIỀU PHỐI ĐƯỜNG ĐI (IEEE2021Planner)
+Triển khai lớp `IEEE2021Planner` gồm 2 tầng:
+
+#### A. Tầng Vĩ mô (Macro Routing - FTEN & Markov Traffic Flow Prediction):
+1. **Phân vùng Sector Động (Dynamic Sector Partitioning):**
+   - Chia lưới $N_x \times N_y$ thành các sector hình vuông.
+   - *Lưu ý hiệu năng cực kỳ quan trọng:* KHÔNG hardcode kích thước block cố định là 4. Trên bản đồ $89\times 89$, block = 4 sẽ sinh ra 529 sector làm bùng nổ đồ thị FTEN với hơn 2.100 cạnh và 529 lần chạy Dijkstra. 
+   - Phải tính kích thước block động theo tỷ lệ bản đồ: `sector_block_size = max(4, round(grid_n / 8))` (trên lưới 89x89 sẽ cho block cỡ 11, tạo ra khoảng 81 sector, giữ đồ thị FTEN gọn gàng đúng tinh thần bài báo).
+   - Xây dựng đồ thị tô-pô sector kề nhau (FTEN) và tính toán khoảng cách tĩnh $\gamma_{ij}$ giữa các tâm sector.
+2. **Dự báo lưu lượng Markov (Markov Traffic Flow Prediction - Equations 1-7):**
+   - Dự báo lưu lượng xe dự kiến di chuyển qua từng sector $j$ trong khoảng nhìn trước (prediction horizon) $H$ bước ($H=20$).
+   - Xác định độ nóng sector (heat value):
+     $$h_j(k) = \frac{M_j(k)}{\max(1.0, C_j - M_j(k))}$$
+     với $M_j(k)$ là số xe dự kiến ở sector $j$ tại bước $k$, $C_j$ là sức chứa (capacity) của sector $j$.
+   - Tính trọng số động cho cạnh FTEN:
+     $$w_{ij}(k) = \gamma_{ij} \times (1 + h_j(k))$$
+   - Kiểm tra và duy trì tính chất FIFO (Equation 7 trong bài báo) để đảm bảo tính nhân quả thời gian:
+     $$w_{ij}(k+1) \ge w_{ij}(k) - 1$$
+3. **Thuật toán Định tuyến Vĩ mô (Algorithm 1 FTEN A*):**
+   - Tìm chuỗi sector tối ưu từ sector xuất phát đến sector đích trên đồ thị FTEN với trọng số động $w_{ij}(k)$. Chuỗi sector này đóng vai trò hướng dẫn vĩ mô (macro guidance bias) cho tầng vi mô.
+
+#### B. Tầng Vi mô (Micro Space-Time Path Planning - CBS-A*):
+1. **Không - Thời gian Rời rạc (Space-Time Reservations):**
+   - Robot di chuyển theo nhịp hành động rời rạc (mỗi hành động mất $A$ tick vật lý, thông thường `action_ticks = 20`).
+2. **Hai ràng buộc tránh va chạm bất định (Uncertainty Collision Constraints):**
+   - **Ràng buộc đỉnh (Vertex Collision):** $q^n(k) \ne q^g(k)$ — Tại cùng thời điểm $t$, không có 2 robot nào cùng chiếm dụng một ô lưới.
+   - **Ràng buộc nối đuôi an toàn (Robust Following Collision - Eq. 8-9):**
+     $$q^n(k+A) \ne q^g(k)$$
+     Robot đi sau không được phép bước vào ô xuất phát của robot đi trước chừng nào robot đi trước chưa rời đi hoàn toàn (giữ chốt ô xuất phát trong suốt khoảng thời gian $A$ tick của hành động).
+3. **Terminal Holds (Chốt an toàn điểm dừng):**
+   - Khi một robot lập kế hoạch tới đích (ô lấy hàng hoặc ô trả hàng), planner phải tạo một "terminal hold" đặt chỗ vô hạn hoặc kéo dài tại ô đích đó cho robot này. Điều này ngăn các xe khác trong hệ thống vô tình coi ô đích là ô trống và lập đường đi xuyên qua hoặc chiếm chỗ.
+
+---
+
+## 3. CƠ CHẾ ĐỒNG BỘ NHỊP RỜI RẠC & GIAO THỨC TRUYỀN THÔNG (SLOT PACING & K-STEP)
+
+Khung thuật toán IEEE 2021 vận hành theo mô hình chu kỳ rời rạc (Discrete Time Slots) và mô hình kênh truyền bất định $K$-step horizon:
+1. **Đồng bộ hóa Slot Pacing (`slot_pacing = True`):**
+   - Trong `Benchmark_auth`, khi chạy `ieee2021`, cờ `slot_pacing` phải luôn được kích hoạt. Lệnh điều khiển được phát và nhận theo chu kỳ $A$ tick (20 ticks/slot).
+2. **Kênh truyền thông K-Step Redundancy ($K=3$):**
+   - Bài báo sử dụng cơ chế chịu lỗi truyền thông $K$-step (nếu mất gói tin, xe vẫn có thể chạy nốt tối đa $K$ bước an toàn trong vùng dự phòng đã đặt chỗ).
+   - Khi người dùng chọn thuật toán `ieee2021` trên giao diện GUI (`simlab/ui.py`):
+     - **TỰ ĐỘNG BỎ CHỌN** ô checkbox "Giao thức chốt an toàn {a,b}" (vì {a,b} là giao thức chốt dừng cục bộ riêng của nhóm nghiên cứu, còn IEEE 2021 dùng cơ chế $K$-step).
+     - **TỰ ĐỘNG THIẾT LẬP** mô hình truyền thông thành `k_step` với `k_step_limit = 3`.
+     - **CÀI ĐẶT THỜI GIAN COI XE LÀ TREO/NGẮT KẾT NỐI:** Chỉnh ngưỡng timeout phát hiện xe treo từ 60s xuống còn **10s** để phản ứng đúng với độ trễ bài báo.
+
+---
+
+## 4. BẢNG BẮT BUỘC TỐI ƯU HÓA HIỆU NĂNG CHO MAP LỚN (89x89, 120 ROBOTS)
+
+Nếu lập trình một cách ngây thơ, mô phỏng 89x89 với 120 xe sẽ bị nghẽn nghiêm trọng (chỉ 5 tick đã mất 37 giây, mô phỏng 60 phút sẽ mất tới 17 giờ!). Bạn BẮT BUỘC phải cài đặt chính xác 5 kỹ thuật tối ưu hóa sau:
+
+1. **Tối ưu hóa vòng lặp `_predict_traffic_flow`:**
+   - *Lỗi cũ:* Lặp qua $N_s$ sector (529), bên trong lặp qua $N_r$ xe (120) và $H$ bước (20) $\to 529 \times 120 \times 20 = 1.269.600$ phép duyệt cho MỖI xe trong mỗi tick.
+   - *Cách tối ưu:* Đảo ngược vòng lặp: Duyệt trực tiếp qua danh sách quỹ đạo xe đang hoạt động $O(N_r \times H)$ ($120 \times 20 = 2.400$ bước), ghi nhận số xe vào hash table `M_pred[sec_id][k]`. Chỉ tính `dynamic_w` cho những sector thực sự có xe đi qua.
+2. **Bộ đệm cấp Tick (Per-Tick Caching for Macro Paths):**
+   - Lưu trữ kết quả `dyn_w` và `macro_paths[(start_sec, dest_sec)]` trong cùng một tick logic (`current_time`). Tất cả 120 robot trong tick đó dùng chung kết quả này thay vì mỗi xe tự chạy lại dự báo vĩ mô.
+3. **Mở rộng độ sâu tìm kiếm `max_depth` tương xứng kích thước lưới:**
+   - *Lỗi cũ:* Hardcode `CA_MAX_DEPTH = 60`. Trên lưới 89x89, 66% cặp điểm có khoảng cách Manhattan > 60. Các xe liên tục thất bại ở bước 60, kích hoạt hàm tìm kiếm 30 ô thay thế (alternative targets), tạo ra vòng lặp bão hòa A* hàng trăm nghìn lần mỗi giây.
+   - *Cách tối ưu:* `max_depth = max(settings.CA_MAX_DEPTH, (self.nx + self.ny) * 3)` (trên map 89x89 là 534 bước). Nhờ vậy A* tìm thấy đường đích ngay lập tức trong 0.03s, triệt tiêu hoàn toàn hiện tượng thrashing.
+4. **Tích hợp Bảng dữ liệu tĩnh `StaticTables` cho `ieee2021`:**
+   - Trong `simlab/algorithms.py`, khi khởi tạo `make_algorithm('ieee2021', fast=True)`, phải gắn `StaticTables(planner)`.
+   - Trong `IEEE2021Planner`, cài đặt hàm `get_heuristic(start_pose, target_xy)`:
+     - Nếu xe xuất phát tại trạm lấy hàng `(sx, sy) in tables.pickup_to_delivery`: Tra cứu trực tiếp khoảng cách tới ô trả hàng trong bảng $O(1)$, loại bỏ hoàn toàn hàng chục nghìn lượt reverse BFS trên 7.921 ô của `resolve_best_delivery_node`.
+     - Nếu là điểm bất kỳ và đồ thị có `_reverse_neighbors` (lưới lớn > 400 ô): Dùng `tables.heuristic` (bảng BFS mảng `array('H')` được lưu vĩnh viễn, không bị xóa theo LRU 256 phần tử).
+     - Nếu lưới nhỏ ($\le 400$ ô): Gọi `super().get_heuristic`.
+5. **Loại bỏ Generator Comprehension trong kiểm tra va chạm `is_occupied`:**
+   - Thay thế các biểu thức `all(not is_occupied(...) for ...)` bằng vòng lặp tường minh `for tt in ...: if is_occupied(...): return False; break` để tránh cấp phát hàng triệu đối tượng generator trong heap mỗi giây.
+
+---
+
+## 5. DANH MỤC CÁC TỆP CẦN TRIỂN KHAI VÀ CHỈNH SỬA
+
+### Tệp 1: `algorithms/ieee2021_framework.py` (Tạo mới hoặc cập nhật toàn diện)
+- Chứa toàn bộ lớp `IEEETaskAllocator` và `IEEE2021Planner`.
+- Chứa các phương thức:
+  - `__init__(self, grid_n, traffic_mgr, sector_block_size=None, prediction_horizon=40)`: Tính `sector_block_size` động, khởi tạo FTEN và bộ nhớ đệm per-tick.
+  - `_build_sector_topology(self)`: Phân vùng sector, tính sức chứa $C_j$, tâm sector, ma trận khoảng cách $\gamma_{ij}$, và bảng khoảng cách tĩnh giữa các sector bằng Dijkstra.
+  - `_predict_traffic_flow(self, active_robot_trajectories)`: Dự báo lưu lượng Markov $O(N_r \times H)$ và trọng số động $w_{ij}(k)$.
+  - `_algorithm_1_ften_a_star(self, start_sec, dest_sec, dynamic_w)`: A* vĩ mô trên đồ thị FTEN.
+  - `find_path_space_time(self, start_pose, target_xy, current_time, robot_name, max_depth=None, blocked_cells=None)`: CBS-A* vi mô với ràng buộc va chạm đỉnh, robust following, và terminal holds.
+  - `get_heuristic(self, start_pose, target_xy)`: Tích hợp với `StaticTables` cho tra cứu $O(1)$.
+  - `reserve_path(self, robot_name, path_states, start_time, start_pos=None)`: Đặt chỗ đường đi bao gồm giữ ô xuất phát (robust following) và tạo terminal hold tại ô cuối.
+  - `clear_reservation(self, robot_name, keep_current_time=None, keep_pos=None)`: Xóa đặt chỗ của robot khi hoàn thành hoặc đổi nhiệm vụ.
+
+### Tệp 2: `simlab/algorithms.py`
+- Bổ sung `'ieee2021': 'IEEE 2021 — Liu et al. (FTEN + CBS-A*)'` vào từ điển `ALGORITHMS`.
+- Cập nhật hàm `make_algorithm`:
+  ```python
+  if key == 'ieee2021':
+      from algorithms.ieee2021_framework import IEEE2021Planner, IEEETaskAllocator
+      planner = IEEE2021Planner(grid_n, traffic)
+      allocator = IEEETaskAllocator
+      if fast:
+          from simlab.static_tables import StaticTables
+          StaticTables(planner)
+      return planner, allocator
+
+Tệp 3: simlab/ui.py
+Sửa màu chữ trong combobox (giao diện nền tối: chữ combobox phải hiển thị màu tối/đen hoặc có tương phản cao để người dùng đọc rõ ràng, tránh chữ trắng trên nền trắng).
+Bắt sự kiện thay đổi thuật toán (on_algorithm_change):
+Khi chọn ieee2021:
+Tự động bỏ chọn checkbox "Giao thức chốt an toàn {a,b}".
+Tự động chọn checkbox "Slot Pacing".
+Thiết lập combobox mô hình truyền thông thành k_step, số bước $K=3$.
+Thiết lập ngưỡng timeout coi xe là treo thành 10 giây.
+Tệp 4: simlab/tests/test_ieee2021_benchmark.py (Bộ kiểm định chất lượng)
+Xây dựng 6 test case tự động bao quát:
+Test phân nhiệm tuân thủ C3 và C4 của IEEETaskAllocator.
+Test phân vùng Sector và đồ thị FTEN của IEEE2021Planner.
+Test dự báo lưu lượng Markov và tính trọng số động.
+Test CBS-A* tránh va chạm đỉnh và va chạm robust following.
+Test tính năng Terminal Holds không cho phép xe khác cướp ô đích.
+Test mô phỏng tích hợp headless 30s với 120 xe, xác nhận 0 va chạm và thông lượng giao hàng ổn định.
+6. QUY TRÌNH THỰC THI THEO SPEC-DRIVEN DEVELOPMENT (SDD)
+Bạn hãy thực hiện tuần tự qua các bước sau, không nhảy cóc:
+
+Kiểm tra hiện trạng (Inspect): Đọc kỹ các tệp simlab/algorithms.py, simlab/runner.py, simlab/system_ours.py, simlab/static_tables.py để hiểu rõ luồng gọi hàm.
+Triển khai Mã nguồn Thuật toán: Viết hoàn chỉnh algorithms/ieee2021_framework.py với đầy đủ các tối ưu hóa hiệu năng đã nêu ở Mục 4.
+Cập nhật Cấu hình & Giao diện: Cập nhật simlab/algorithms.py và simlab/ui.py.
+Kiểm thử Đơn vị & Tích hợp: Chạy lệnh python -m unittest discover -s simlab/tests để đảm bảo 100% test case PASS.
+Chạy Thử nghiệm Benchmark Quy mô Lớn: Chạy thử nghiệm mô phỏng trên bản đồ $89\times 89$, 120 xe qua ít nhất 200 tick và đo đạc:
+Thời gian xử lý mỗi tick (ms/tick).
+Số va chạm (phải bằng 0).
+Số lượng hàng giao thành công tăng dần đều theo thời gian.
+Báo cáo Kết quả Nghiệm thu: Trình bày kết quả đo đạc, so sánh hiệu năng, và xác nhận mã nguồn đã tuân thủ trọn vẹn quy tắc "Zero Touch Real Core".
